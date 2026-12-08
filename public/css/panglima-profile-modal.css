@@ -1,0 +1,216 @@
+
+/* POPUP KELENGKAPAN PROFIL PANGLIMA */
+
+.profile-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.profile-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 25, 48, .72);
+    backdrop-filter: blur(5px);
+}
+
+.profile-modal-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 430px;
+    overflow: hidden;
+    border-radius: 23px;
+    background: white;
+    box-shadow: 0 25px 80px rgba(0,0,0,.25);
+    animation: profileModalShow .35s ease;
+}
+
+@keyframes profileModalShow {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.profile-modal-close {
+    position: absolute;
+    z-index: 3;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.18);
+    color: white;
+}
+
+.profile-modal-banner {
+    position: relative;
+    overflow: hidden;
+    padding: 30px 28px 25px;
+    background: linear-gradient(135deg, #102b4e, #2878d0);
+    color: white;
+    text-align: center;
+}
+
+.profile-modal-label {
+    display: inline-block;
+    padding: 7px 12px;
+    border: 1px solid rgba(244,198,106,.5);
+    border-radius: 30px;
+    background: rgba(244,198,106,.13);
+    color: #f4c66a;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.profile-modal-illustration {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 115px;
+    color: #f4c66a;
+}
+
+.profile-modal-illustration .bi-book-half {
+    font-size: 76px;
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,.2));
+}
+
+.profile-modal-illustration .bi-stars {
+    position: absolute;
+    top: 15px;
+    right: 55px;
+    font-size: 25px;
+}
+
+.profile-modal-illustration .bi-compass-fill {
+    position: absolute;
+    bottom: 15px;
+    left: 65px;
+    font-size: 27px;
+    color: white;
+}
+
+.profile-modal-banner h2 {
+    margin: 0 0 10px;
+    color: white;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.profile-modal-banner p {
+    margin: 0;
+    color: rgba(255,255,255,.82);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.profile-modal-body {
+    padding: 25px 28px 23px;
+}
+
+.profile-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 11px;
+    color: #102b4e;
+    font-size: 13px;
+}
+
+.profile-progress-heading span {
+    color: #2878d0;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.profile-progress-track {
+    height: 12px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e9eff6;
+}
+
+.profile-progress-value {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #2878d0, #52b6e8, #f4c66a);
+    transition: width .5s ease;
+}
+
+.profile-progress-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 17px 0 20px;
+    color: #66778b;
+    font-size: 11px;
+}
+
+.profile-progress-info i {
+    color: #d49a24;
+    font-size: 20px;
+}
+
+.profile-modal-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    background: linear-gradient(100deg, #2878d0, #102b4e);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 7px 17px rgba(40,120,208,.2);
+}
+
+.profile-modal-button:hover {
+    color: white;
+    transform: translateY(-1px);
+}
+
+.profile-modal-later {
+    display: block;
+    width: 100%;
+    margin-top: 14px;
+    border: 0;
+    background: transparent;
+    color: #8491a1;
+    font-size: 11px;
+}
+
+@media (max-width: 480px) {
+    .profile-modal {
+        padding: 14px;
+    }
+
+    .profile-modal-banner {
+        padding: 25px 20px 22px;
+    }
+
+    .profile-modal-body {
+        padding: 22px 20px;
+    }
+
+    .profile-modal-banner h2 {
+        font-size: 21px;
+    }
+}

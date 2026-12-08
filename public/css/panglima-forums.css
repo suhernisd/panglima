@@ -1,0 +1,1915 @@
+
+/* =====================================================
+   PANGLIMA FORUM LITERASI
+   Main Theme: Navy & Gold
+===================================================== */
+
+.pf-page {
+    --pf-navy: #102b4e;
+    --pf-navy-dark: #0a1e36;
+    --pf-navy-light: #1d426c;
+    --pf-gold: #f4c66a;
+    --pf-gold-dark: #dba944;
+    --pf-text: #25364b;
+    --pf-muted: #7c8999;
+    --pf-border: #e8edf3;
+    --pf-bg: #f5f7fa;
+
+    background: var(--pf-bg);
+    min-height: 100vh;
+    padding: 22px 0 55px;
+    color: var(--pf-text);
+}
+
+/* BREADCRUMB */
+
+.pf-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    color: var(--pf-muted);
+    font-size: 12px;
+}
+
+.pf-breadcrumb a {
+    color: var(--pf-navy);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.pf-breadcrumb a:hover {
+    color: var(--pf-gold-dark);
+}
+
+.pf-breadcrumb i {
+    font-size: 10px;
+}
+
+/* HERO */
+
+.pf-hero {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 330px;
+    padding: 48px 60px;
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 85% 15%, rgba(244,198,106,.17), transparent 30%),
+        linear-gradient(120deg, var(--pf-navy-dark), var(--pf-navy) 65%, #1c4169);
+    color: #fff;
+}
+
+.pf-hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 50%;
+    right: 4%;
+    top: -170px;
+}
+
+.pf-hero::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 50%;
+    right: 13%;
+    bottom: -180px;
+}
+
+.pf-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 590px;
+}
+
+.pf-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 20px;
+    color: var(--pf-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.pf-label-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--pf-gold);
+    box-shadow: 0 0 12px rgba(244,198,106,.8);
+}
+
+.pf-hero h1 {
+    margin: 0 0 18px;
+    color: #fff;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -1.5px;
+}
+
+.pf-hero h1 span {
+    color: var(--pf-gold);
+}
+
+.pf-hero-content > p {
+    max-width: 520px;
+    margin-bottom: 25px;
+    color: rgba(255,255,255,.75);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.pf-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pf-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 21px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.pf-btn-gold {
+    background: var(--pf-gold);
+    color: var(--pf-navy-dark);
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+}
+
+.pf-btn-gold:hover {
+    background: #ffda8b;
+    color: var(--pf-navy-dark);
+    transform: translateY(-3px);
+}
+
+.pf-welcome {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255,255,255,.8);
+    font-size: 12px;
+}
+
+/* HERO ILLUSTRATION */
+
+.pf-hero-art {
+    position: relative;
+    z-index: 2;
+    width: 280px;
+    height: 240px;
+    flex-shrink: 0;
+}
+
+.pf-art-circle {
+    position: absolute;
+    width: 175px;
+    height: 175px;
+    top: 30px;
+    left: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(244,198,106,.5);
+    border-radius: 50%;
+    background: rgba(255,255,255,.08);
+    box-shadow: 0 0 50px rgba(244,198,106,.12);
+}
+
+.pf-art-circle i {
+    color: var(--pf-gold);
+    font-size: 85px;
+}
+
+.pf-art-card {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 14px;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 10px;
+    background: rgba(255,255,255,.13);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pf-art-card i {
+    color: var(--pf-gold);
+    font-size: 17px;
+}
+
+.pf-art-card-one {
+    top: 10px;
+    right: 0;
+}
+
+.pf-art-card-two {
+    left: 0;
+    bottom: 43px;
+}
+
+.pf-art-card-three {
+    right: 0;
+    bottom: 5px;
+}
+
+/* STATISTICS */
+
+.pf-stats {
+    position: relative;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin: -25px 35px 48px;
+    padding: 22px 15px;
+    border: 1px solid var(--pf-border);
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(16,43,78,.06);
+}
+
+.pf-stat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 4px 15px;
+    border-right: 1px solid var(--pf-border);
+}
+
+.pf-stat:last-child {
+    border-right: 0;
+}
+
+.pf-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #f1f5fa;
+    color: var(--pf-navy);
+    font-size: 19px;
+}
+
+.pf-stat strong {
+    display: block;
+    color: var(--pf-navy);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.pf-stat span {
+    display: block;
+    margin-top: 4px;
+    color: var(--pf-muted);
+    font-size: 11px;
+}
+
+/* CREATE BANNER */
+
+.pf-create-banner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    padding: 24px 28px;
+    border: 1px solid #f0dfb8;
+    border-radius: 15px;
+    background: linear-gradient(110deg, #fffaf0, #fff);
+}
+
+.pf-create-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: #fff0cd;
+    color: #b78328;
+    font-size: 25px;
+}
+
+.pf-create-content {
+    flex: 1;
+}
+
+.pf-create-content > span {
+    color: #b78328;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.pf-create-content h2 {
+    margin: 5px 0;
+    color: var(--pf-navy);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.pf-create-content p {
+    margin: 0;
+    color: var(--pf-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.pf-btn-navy {
+    background: var(--pf-navy);
+    color: #fff;
+}
+
+.pf-btn-navy:hover {
+    background: var(--pf-navy-light);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* SECTION HEADING */
+
+.pf-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.pf-section-label {
+    color: #b78328;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.pf-section-heading h2 {
+    margin: 7px 0 5px;
+    color: var(--pf-navy);
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.pf-section-heading p {
+    margin: 0;
+    color: var(--pf-muted);
+    font-size: 13px;
+}
+
+.pf-category-total {
+    padding: 8px 13px;
+    border: 1px solid var(--pf-border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--pf-navy);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* CATEGORY CARD */
+
+.pf-category-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 260px;
+    overflow: hidden;
+    border: 1px solid var(--pf-border);
+    border-radius: 14px;
+    background: #fff;
+    transition: .25s ease;
+}
+
+.pf-category-card:hover {
+    border-color: rgba(244,198,106,.9);
+    box-shadow: 0 12px 30px rgba(16,43,78,.09);
+    transform: translateY(-5px);
+}
+
+.pf-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 21px 21px 12px;
+}
+
+.pf-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    border-radius: 13px;
+    background: #edf2f8;
+    color: var(--pf-navy);
+    font-size: 21px;
+    transition: .25s ease;
+}
+
+.pf-category-card:hover .pf-card-icon {
+    background: var(--pf-navy);
+    color: var(--pf-gold);
+}
+
+.pf-topic-count {
+    padding: 6px 10px;
+    border-radius: 30px;
+    background: #f5f7fa;
+    color: var(--pf-muted);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.pf-card-content {
+    flex: 1;
+    padding: 5px 21px 12px;
+}
+
+.pf-card-content h3 {
+    margin: 8px 0;
+    color: var(--pf-navy);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.pf-card-content p {
+    display: -webkit-box;
+    overflow: hidden;
+    min-height: 42px;
+    margin: 0;
+    color: var(--pf-muted);
+    font-size: 12px;
+    line-height: 1.7;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.pf-card-latest {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 21px;
+    padding: 12px 0;
+    border-top: 1px solid #f0f2f5;
+    color: var(--pf-muted);
+    font-size: 10px;
+}
+
+.pf-card-latest i {
+    color: #b78328;
+}
+
+/* CARD ACTIONS */
+
+.pf-card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 13px 20px;
+    border-top: 1px solid var(--pf-border);
+    background: #fcfdff;
+}
+
+.pf-link-explore,
+.pf-link-create {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.pf-link-explore {
+    color: var(--pf-navy);
+}
+
+.pf-link-explore:hover {
+    color: #b78328;
+}
+
+.pf-link-create {
+    padding: 8px 12px;
+    border-radius: 7px;
+    background: #fff2d6;
+    color: #95651a;
+}
+
+.pf-link-create:hover {
+    background: var(--pf-gold);
+    color: var(--pf-navy-dark);
+}
+
+/* EMPTY STATE */
+
+.pf-empty {
+    padding: 55px 20px;
+    border: 1px dashed #ccd5df;
+    border-radius: 15px;
+    background: #fff;
+    text-align: center;
+}
+
+.pf-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 17px;
+    border-radius: 50%;
+    background: #edf2f8;
+    color: var(--pf-navy);
+    font-size: 27px;
+}
+
+.pf-empty h3 {
+    color: var(--pf-navy);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.pf-empty p {
+    margin: 0;
+    color: var(--pf-muted);
+    font-size: 12px;
+}
+
+/* BOTTOM BANNER */
+
+.pf-bottom {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    margin-top: 55px;
+    padding: 28px 32px;
+    border-radius: 15px;
+    background: var(--pf-navy);
+    color: #fff;
+}
+
+.pf-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: rgba(244,198,106,.15);
+    color: var(--pf-gold);
+    font-size: 27px;
+}
+
+.pf-bottom span {
+    color: var(--pf-gold);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+.pf-bottom h2 {
+    margin: 6px 0;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.pf-bottom p {
+    margin: 0;
+    color: rgba(255,255,255,.7);
+    font-size: 11px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 991px) {
+
+    .pf-hero {
+        padding: 40px 35px;
+    }
+
+    .pf-hero-art {
+        transform: scale(.85);
+        transform-origin: center right;
+        margin-left: -20px;
+    }
+
+    .pf-stats {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .pf-stat {
+        gap: 9px;
+        padding: 4px 9px;
+    }
+
+    .pf-stat-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .pf-stat strong {
+        font-size: 19px;
+    }
+
+    .pf-stat span {
+        font-size: 10px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 767px) {
+
+    .pf-page {
+        padding-top: 15px;
+    }
+
+    .pf-breadcrumb {
+        margin-bottom: 15px;
+        font-size: 10px;
+    }
+
+    .pf-hero {
+        min-height: auto;
+        padding: 32px 23px;
+        border-radius: 15px;
+    }
+
+    .pf-hero-content {
+        max-width: 100%;
+    }
+
+    .pf-label {
+        margin-bottom: 15px;
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+
+    .pf-hero h1 {
+        font-size: 31px;
+    }
+
+    .pf-hero-content > p {
+        font-size: 12px;
+    }
+
+    .pf-hero-art {
+        display: none;
+    }
+
+    .pf-hero-actions {
+        gap: 14px;
+    }
+
+    .pf-btn {
+        padding: 11px 15px;
+        font-size: 11px;
+    }
+
+    .pf-welcome {
+        font-size: 10px;
+    }
+
+    .pf-stats {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin: -10px 10px 35px;
+        padding: 8px 15px;
+    }
+
+    .pf-stat {
+        justify-content: flex-start;
+        padding: 13px 5px;
+        border-right: 0;
+        border-bottom: 1px solid var(--pf-border);
+    }
+
+    .pf-stat:last-child {
+        border-bottom: 0;
+    }
+
+    .pf-stat-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .pf-stat strong {
+        font-size: 19px;
+    }
+
+    .pf-create-banner {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 13px;
+        margin-bottom: 38px;
+        padding: 19px;
+    }
+
+    .pf-create-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    .pf-create-content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .pf-create-content h2 {
+        font-size: 16px;
+    }
+
+    .pf-create-content p {
+        font-size: 11px;
+    }
+
+    .pf-create-action {
+        width: 100%;
+        padding-left: 58px;
+    }
+
+    .pf-create-action .pf-btn {
+        width: 100%;
+    }
+
+    .pf-section-heading {
+        align-items: flex-start;
+    }
+
+    .pf-section-heading h2 {
+        font-size: 23px;
+    }
+
+    .pf-section-heading p {
+        font-size: 11px;
+    }
+
+    .pf-category-total {
+        padding: 7px 9px;
+        font-size: 9px;
+    }
+
+    .pf-category-card {
+        min-height: 245px;
+    }
+
+    .pf-bottom {
+        align-items: flex-start;
+        gap: 14px;
+        margin-top: 38px;
+        padding: 21px;
+    }
+
+    .pf-bottom-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    .pf-bottom h2 {
+        font-size: 15px;
+    }
+
+    .pf-bottom p {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .pf-hero h1 {
+        font-size: 27px;
+    }
+
+    .pf-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pf-card-actions {
+        padding: 11px 14px;
+    }
+
+    .pf-link-explore,
+    .pf-link-create {
+        font-size: 10px;
+    }
+}
+
+
+/* =====================================================
+   PANGLIMA - CREATE DISCUSSION
+===================================================== */
+
+.pf-form-header {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin: 15px 0 30px;
+}
+
+.pf-form-header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: #eaf0f7;
+    color: #102b4e;
+    font-size: 25px;
+}
+
+.pf-form-header h1 {
+    margin: 5px 0;
+    color: #102b4e;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.pf-form-header p {
+    margin: 0;
+    color: #7c8999;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* FORM CARD */
+
+.pf-form-card {
+    padding: 28px;
+    border: 1px solid #e8edf3;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(16,43,78,.04);
+}
+
+/* CATEGORY SELECTED */
+
+.pf-form-category {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 28px;
+    padding: 15px;
+    border: 1px solid #e7edf5;
+    border-radius: 11px;
+    background: #f7f9fc;
+}
+
+.pf-form-category-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #102b4e;
+    color: #f4c66a;
+    font-size: 19px;
+}
+
+.pf-form-category > div:nth-child(2) {
+    flex: 1;
+}
+
+.pf-form-category > div:nth-child(2) span {
+    display: block;
+    margin-bottom: 3px;
+    color: #7c8999;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.pf-form-category > div:nth-child(2) strong {
+    color: #102b4e;
+    font-size: 13px;
+}
+
+.pf-category-selected {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #27845c;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* INPUT */
+
+.pf-form-group {
+    margin-bottom: 24px;
+}
+
+.pf-form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #102b4e;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.pf-required {
+    color: #d9534f;
+}
+
+.pf-form-control {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dfe5ec;
+    border-radius: 9px;
+    background: #fff;
+    color: #25364b;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: .2s ease;
+}
+
+.pf-form-control::placeholder {
+    color: #a5afbb;
+    font-weight: 400;
+}
+
+.pf-form-control:focus {
+    border-color: #102b4e;
+    box-shadow: 0 0 0 3px rgba(16,43,78,.08);
+}
+
+.pf-form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.pf-form-textarea {
+    min-height: 210px;
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.pf-form-hint {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    margin-top: 8px;
+    color: #8995a3;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.pf-form-hint i {
+    margin-top: 2px;
+    color: #b78328;
+}
+
+.pf-error {
+    margin-top: 7px;
+    color: #dc3545;
+    font-size: 11px;
+}
+
+/* NOTICE */
+
+.pf-form-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 28px 0;
+    padding: 15px;
+    border: 1px solid #e7edf5;
+    border-radius: 10px;
+    background: #f7f9fc;
+}
+
+.pf-form-notice > i {
+    color: #27845c;
+    font-size: 20px;
+}
+
+.pf-form-notice strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #102b4e;
+    font-size: 11px;
+}
+
+.pf-form-notice p {
+    margin: 0;
+    color: #7c8999;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.pf-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f4;
+}
+
+.pf-btn-cancel,
+.pf-btn-submit {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    min-height: 43px;
+    padding: 11px 19px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .2s ease;
+    cursor: pointer;
+}
+
+.pf-btn-cancel {
+    border: 1px solid #dfe5ec;
+    background: #fff;
+    color: #657386;
+}
+
+.pf-btn-cancel:hover {
+    background: #f5f7fa;
+    color: #102b4e;
+}
+
+.pf-btn-submit {
+    background: #102b4e;
+    color: #fff;
+}
+
+.pf-btn-submit i {
+    color: #f4c66a;
+}
+
+.pf-btn-submit:hover {
+    background: #1d426c;
+    transform: translateY(-2px);
+}
+
+/* SIDEBAR */
+
+.pf-form-sidebar {
+    position: sticky;
+    top: 25px;
+    overflow: hidden;
+    border: 1px solid #e8edf3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(16,43,78,.04);
+}
+
+.pf-sidebar-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 19px;
+    border-bottom: 1px solid #edf0f4;
+    color: #102b4e;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.pf-sidebar-heading i {
+    color: #c49335;
+    font-size: 18px;
+}
+
+.pf-tips-list {
+    padding: 8px 19px;
+}
+
+.pf-tip-item {
+    display: flex;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.pf-tip-item:last-child {
+    border-bottom: 0;
+}
+
+.pf-tip-item > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #fff3d9;
+    color: #a87824;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.pf-tip-item strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #102b4e;
+    font-size: 11px;
+}
+
+.pf-tip-item p {
+    margin: 0;
+    color: #8995a3;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* QUOTE */
+
+.pf-sidebar-quote {
+    margin: 0 19px 19px;
+    padding: 17px;
+    border-radius: 10px;
+    background: #102b4e;
+}
+
+.pf-sidebar-quote > i {
+    color: #f4c66a;
+    font-size: 21px;
+}
+
+.pf-sidebar-quote p {
+    margin: 7px 0 10px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.pf-sidebar-quote span {
+    color: #f4c66a;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .pf-form-header {
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 22px;
+    }
+
+    .pf-form-header-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 20px;
+    }
+
+    .pf-form-header h1 {
+        font-size: 22px;
+    }
+
+    .pf-form-header p {
+        font-size: 11px;
+    }
+
+    .pf-form-card {
+        padding: 18px;
+    }
+
+    .pf-form-category {
+        gap: 9px;
+        padding: 11px;
+    }
+
+    .pf-form-category-icon {
+        width: 37px;
+        height: 37px;
+        font-size: 16px;
+    }
+
+    .pf-form-category > div:nth-child(2) strong {
+        font-size: 11px;
+    }
+
+    .pf-category-selected {
+        font-size: 9px;
+    }
+
+    .pf-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .pf-btn-cancel,
+    .pf-btn-submit {
+        width: 100%;
+    }
+
+    .pf-form-sidebar {
+        position: static;
+    }
+}
+/* Kutipan pesan yang dibalas */
+.forum-reply-quote {
+    background: #f1f4f8;
+    border-left: 3px solid var(--navy);
+    border-radius: 6px;
+    padding: 10px 13px;
+    max-width: 100%;
+}
+
+.forum-reply-quote-author {
+    color: var(--navy);
+    font-size: 0.82rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.forum-reply-quote-body {
+    color: #64748b;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    white-space: pre-line;
+}
+
+/* Form balasan */
+.forum-inline-reply-form {
+    padding: 14px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Satu alur percakapan */
+.forum-reply-item {
+    padding: 16px 0;
+    border-bottom: 1px solid #e9edf2;
+}
+
+.forum-reply-item:last-child {
+    border-bottom: none;
+}
+
+.forum-reply-body {
+    line-height: 1.75;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   DISKUSI TERBARU
+===================================== */
+
+.pf-latest-section {
+    margin-top: 65px;
+}
+
+.pf-latest-list {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.pf-latest-item {
+    padding: 23px 26px;
+    border-bottom: 1px solid #edf0f4;
+    transition: background .2s ease;
+}
+
+.pf-latest-item:last-child {
+    border-bottom: none;
+}
+
+.pf-latest-item:hover {
+    background: #fafbfd;
+}
+
+.pf-latest-meta,
+.pf-latest-footer,
+.pf-latest-stats {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pf-latest-meta {
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.pf-latest-category {
+    color: var(--navy);
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+.pf-latest-time {
+    color: #8993a2;
+    font-size: .8rem;
+}
+
+.pf-latest-title {
+    margin: 0 0 9px;
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.pf-latest-title a {
+    color: #182b43;
+    text-decoration: none;
+}
+
+.pf-latest-title a:hover {
+    color: #b68a32;
+}
+
+.pf-latest-description {
+    color: #687586;
+    font-size: .94rem;
+    line-height: 1.75;
+    margin-bottom: 16px;
+}
+
+.pf-latest-footer {
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.pf-latest-author,
+.pf-latest-stats {
+    color: #7b8795;
+    font-size: .82rem;
+    gap: 17px;
+}
+
+.pf-latest-stats span {
+    white-space: nowrap;
+}
+
+.pf-latest-closed {
+    color: #a45b35;
+}
+
+.pf-latest-pagination {
+    margin-top: 22px;
+}
+
+@media (max-width: 576px) {
+    .pf-latest-item {
+        padding: 18px;
+    }
+
+    .pf-latest-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pf-latest-stats {
+        gap: 12px;
+    }
+
+    .pf-latest-title {
+        font-size: 1rem;
+    }
+}
+
+.forum-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.forum-pagination-info {
+    color: #8490a0;
+    font-size: 13px;
+}
+
+.forum-pagination-info strong {
+    color: #102b4e;
+    font-weight: 700;
+}
+
+.forum-pagination-nav {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.forum-page-number,
+.forum-page-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 38px;
+    height: 38px;
+    padding: 0 11px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: #536276;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    transition: all .2s ease;
+}
+
+.forum-page-number:hover,
+.forum-page-arrow:not(.disabled):hover {
+    color: #102b4e;
+    background: #fff7e5;
+    border-color: #f4c66a;
+    transform: translateY(-2px);
+}
+
+.forum-page-number.active {
+    color: #fff;
+    background: #102b4e;
+    border-color: #102b4e;
+    box-shadow: 0 4px 12px rgba(16, 43, 78, .18);
+}
+
+.forum-page-arrow.disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+@media (max-width: 576px) {
+    .forum-pagination {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* =========================================
+   PANGLIMA - CHAT SERAGAM RATA KIRI
+========================================= */
+
+.forum-replies-section .wa-message-mine,
+.forum-replies-section .wa-message-other {
+    justify-content: flex-start !important;
+}
+
+/* Lebar card sama dengan area form utama */
+/* Lebar card sama dengan area form utama */
+.forum-replies-section .wa-message-wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+
+/* Balasan biasa: biru */
+.forum-replies-section .wa-bubble {
+    background: #eaf2fb;
+    border: 1px solid #cbdcf0;
+    border-radius: 12px;
+    padding: 12px 14px;
+    color: #344054;
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Balasan yang membalas pesan lain: transparan */
+.forum-replies-section .wa-message-row:has(.wa-quoted-message) .wa-bubble {
+    background: transparent;
+    border: 1px solid #dce2e9;
+}
+
+/* Kutipan pesan */
+.forum-replies-section .wa-quoted-message {
+    background: rgba(16, 43, 78, 0.04);
+    border-left: 3px solid #d3a743;
+    border-radius: 5px;
+}
+
+/* Mencegah teks keluar dari bubble */
+.forum-replies-section .wa-message-wrap,
+.forum-replies-section .wa-bubble,
+.forum-replies-section .wa-message-body {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+/* Semua balasan milik sendiri, baik membalas maupun tidak */
+.forum-replies-section .wa-message-mine .wa-bubble {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 1px solid #b8c9dc !important;
+    box-shadow: none !important;
+}
+
+/* Semua balasan yang mengutip pesan sebelumnya */
+.forum-replies-section .wa-message-row:has(.wa-quoted-message) .wa-bubble {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 1px solid #dce2e9 !important;
+    box-shadow: none !important;
+}
+
+/* Waktu dan tombol balas dalam satu baris */
+.wa-message-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.forum-replies-section .wa-message-row {
+    width: 100%;
+    justify-content: flex-start !important;
+}
+
+.wa-message-footer .wa-message-meta {
+    font-size: 10px;
+    color: #89949f;
+}
+
+.wa-message-footer .wa-action-button {
+    margin-left: auto;
+    width: 27px;
+    height: 27px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #718096;
+    font-size: 15px;
+    padding: 0;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.wa-message-footer .wa-action-button:hover {
+    background: rgba(16, 43, 78, .09);
+    color: #102b4e;
+}
+/* Avatar tidak mengurangi lebar bubble */
+.wa-avatar {
+    flex-shrink: 0;
+}
+
+
+@media (max-width: 576px) {
+    .forum-replies-section .wa-message-wrap {
+        width: 80% !important;
+        max-width: 80% !important;
+    }
+}
+
+
+
+.forum-replies-section .wa-message-other .wa-bubble {
+    background: #fff !important;
+    border-bottom-left-radius: 3px !important;
+}
+
+.forum-replies-section .wa-message-mine .wa-bubble {
+    background: #e2f3d9 !important;
+    border-bottom-left-radius: 3px !important;
+    border-bottom-right-radius: 12px !important;
+}
+
+/* Nama, waktu, dan tombol semuanya kiri */
+.forum-replies-section .wa-sender-name,
+.forum-replies-section .wa-message-actions,
+.forum-replies-section .wa-message-meta {
+    text-align: left !important;
+    justify-content: flex-start !important;
+}
+
+.forum-replies-section .wa-message-mine .wa-message-wrap {
+    align-items: stretch !important;
+}
+
+/* Font percakapan */
+.forum-replies-section .wa-bubble {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: 0.05px;
+    color: #344054;
+}
+
+/* Isi pesan */
+.forum-replies-section .wa-message-body {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.75;
+    color: #344054;
+    overflow-wrap: anywhere;
+}
+
+/* Nama pengirim */
+.forum-replies-section .wa-sender-name,
+.forum-replies-section .wa-quote-author {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+}
+
+/* Kutipan pesan */
+.forum-replies-section .wa-quote-text {
+    font-size: 11.5px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* Waktu pesan */
+.forum-replies-section .wa-message-meta {
+    font-size: 10px;
+    font-weight: 400;
+    color: #8994a3;
+}
+
+/* =================================
+   TYPOGRAPHY HALAMAN FORUM PANGLIMA
+================================= */
+
+.forum-page,
+.forum-page * {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Judul halaman dan diskusi */
+.forum-page .forum-page-title,
+.forum-page .forum-topic-title,
+.forum-page h1,
+.forum-page h2,
+.forum-page h3,
+.forum-page h4,
+.forum-page h5 {
+    font-weight: 700;
+    letter-spacing: -0.4px;
+    color: #102b4e;
+}
+
+/* Judul diskusi */
+.forum-page .forum-topic-title {
+    font-size: 21px;
+    line-height: 1.45;
+}
+
+/* Judul bagian */
+.forum-page .forum-section-title {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Isi diskusi */
+.forum-page .forum-topic-body {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #344054;
+}
+
+/* Nama anggota */
+.forum-page .wa-sender-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: #315b83;
+}
+
+/* Isi balasan */
+.forum-page .wa-message-body {
+    font-size: 13px;
+    line-height: 1.8;
+    font-weight: 400;
+    color: #344054;
+}
+
+/* Kutipan */
+.forum-page .wa-quote-author {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.forum-page .wa-quote-text {
+    font-size: 11.5px;
+    line-height: 1.6;
+}
+
+/* Waktu */
+.forum-page .wa-message-meta {
+    font-size: 10px;
+    font-weight: 400;
+    color: #8994a3;
+}
+
+/* Tombol dan form */
+.forum-page button,
+.forum-page input,
+.forum-page textarea,
+.forum-page select {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    font-size: 13px;
+}
+
+/* Breadcrumb dan informasi kecil */
+.forum-page .breadcrumb,
+.forum-page .text-muted {
+    font-size: 11.5px;
+}
+
+
+
+/* =========================================
+   PANGLIMA - RESPONSIVE BALASAN FORUM
+   KHUSUS HP
+========================================= */
+
+@media (max-width: 576px) {
+
+    /* Area percakapan */
+    .forum-replies-section {
+        padding: 12px !important;
+        overflow: hidden;
+    }
+
+    /* Baris setiap pesan */
+    .forum-replies-section .wa-message-row {
+        display: flex !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        gap: 7px;
+        margin-bottom: 13px;
+        justify-content: flex-start !important;
+        align-items: flex-start !important;
+        box-sizing: border-box;
+    }
+
+    /* Avatar */
+    .forum-replies-section .wa-avatar {
+        width: 27px;
+        min-width: 27px;
+        height: 27px;
+        font-size: 11px;
+        flex-shrink: 0;
+    }
+
+    /* Pembungkus pesan */
+    .forum-replies-section .wa-message-wrap {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        flex: 1 1 0 !important;
+        box-sizing: border-box;
+    }
+
+    /* Bubble pesan */
+    .forum-replies-section .wa-bubble {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        padding: 10px 11px !important;
+        border-radius: 10px !important;
+        box-sizing: border-box !important;
+        overflow: hidden;
+    }
+
+    /* Isi pesan */
+    .forum-replies-section .wa-message-body {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        font-size: 12px !important;
+        line-height: 1.65 !important;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        white-space: pre-wrap;
+    }
+
+    /* Kutipan pesan sebelumnya */
+    .forum-replies-section .wa-quoted-message {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 7px 9px;
+        margin-bottom: 8px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .forum-replies-section .wa-quote-author {
+        font-size: 10px !important;
+    }
+
+    .forum-replies-section .wa-quote-text {
+        display: block;
+        font-size: 10px !important;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    /* Waktu dan tombol balas */
+    .forum-replies-section .wa-message-footer {
+        display: flex;
+        width: 100%;
+        max-width: 100%;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        margin-top: 6px;
+    }
+
+    .forum-replies-section .wa-message-meta {
+        font-size: 9px !important;
+        min-width: 0;
+    }
+
+    .forum-replies-section .wa-action-button {
+        width: 25px;
+        min-width: 25px;
+        height: 25px;
+        flex-shrink: 0;
+        margin-left: auto;
+    }
+
+    /* Form balasan */
+    .forum-replies-section .wa-inline-reply-form {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin-top: 8px;
+        box-sizing: border-box;
+    }
+
+    .forum-replies-section .wa-inline-reply-form textarea {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        font-size: 12px;
+        box-sizing: border-box;
+    }
+
+    .forum-replies-section .wa-send-button {
+        min-width: 34px;
+        min-height: 34px;
+    }
+}

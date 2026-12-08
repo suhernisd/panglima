@@ -1,0 +1,794 @@
+
+/* =========================================================
+   PANGLIMA - PROFILE POSTS
+   Form Buat Postingan dan Timeline Postingan Saya
+   ========================================================= */
+
+:root {
+    --profile-post-navy: #102b4e;
+    --profile-post-blue: #2878d0;
+    --profile-post-gold: #f4c66a;
+    --profile-post-text: #24364b;
+    --profile-post-muted: #8795a5;
+    --profile-post-border: #e5ebf1;
+    --profile-post-soft: #f5f8fc;
+}
+
+
+/* =========================================================
+   CARD BUAT POSTINGAN DAN TIMELINE
+   ========================================================= */
+
+.profile-create-post,
+.profile-post-section {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    padding: 22px;
+    margin-bottom: 18px;
+    background: #fff;
+    border: 1px solid var(--profile-post-border);
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(16, 43, 78, 0.045);
+    overflow: hidden;
+}
+
+.profile-create-post::before {
+    content: "";
+    position: absolute;
+    top: -65px;
+    right: -30px;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: rgba(244, 198, 106, 0.10);
+    pointer-events: none;
+}
+
+.profile-create-post > *,
+.profile-post-section > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================================
+   HEADING
+   ========================================================= */
+
+.profile-create-post .profile-timeline-heading,
+.profile-post-section .profile-timeline-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.profile-create-post .profile-timeline-heading h2,
+.profile-post-section .profile-timeline-heading h2 {
+    margin: 0;
+    color: var(--profile-post-navy);
+    font-size: 17px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+.profile-create-post .profile-timeline-heading span,
+.profile-post-section .profile-timeline-heading span {
+    display: block;
+    margin-top: 4px;
+    color: var(--profile-post-muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.profile-post-section .profile-timeline-heading > i {
+    color: var(--profile-post-blue);
+    font-size: 21px;
+}
+
+
+/* =========================================================
+   FORM BUAT POSTINGAN
+   ========================================================= */
+
+.profile-create-post form {
+    width: 100%;
+}
+
+.profile-create-post .create-post-input {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    width: 100%;
+    padding: 3px 0 16px;
+}
+
+.profile-create-post .create-post-avatar {
+    flex: 0 0 auto;
+    width: 42px;
+    height: 42px;
+    margin-top: 4px;
+}
+
+.profile-create-post .create-post-input textarea {
+    display: block;
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    min-height: 95px;
+    padding: 13px 15px;
+    resize: vertical;
+    border: 1px solid #e5ebf2;
+    border-radius: 13px;
+    outline: none;
+    background: #f8fafd;
+    color: var(--profile-post-text);
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.65;
+    transition: border-color .2s ease, box-shadow .2s ease,
+        background .2s ease;
+}
+
+.profile-create-post .create-post-input textarea::placeholder {
+    color: #9aa6b4;
+}
+
+.profile-create-post .create-post-input textarea:focus {
+    border-color: var(--profile-post-blue);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(40, 120, 208, 0.09);
+}
+
+
+/* =========================================================
+   PILIHAN FOTO DAN TOMBOL BAGIKAN
+   ========================================================= */
+
+.profile-create-post .create-post-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 12px;
+    width: 100%;
+    padding-top: 14px;
+    border-top: 1px solid #edf0f4;
+}
+
+/* Tombol Foto */
+.profile-create-post .create-post-actions label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 9px 15px;
+    margin: 0;
+    border: 1px solid #c9def4;
+    border-radius: 10px;
+    background: #eaf3fc;
+    color: var(--profile-post-blue);
+    font-size: 12.5px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.profile-create-post .create-post-actions label:hover {
+    border-color: var(--profile-post-blue);
+    background: #dcecfb;
+}
+
+.profile-create-post .create-post-actions label i {
+    color: var(--profile-post-blue);
+    font-size: 16px;
+}
+
+/* =========================================================
+   NAMA FOTO TERPILIH
+   ========================================================= */
+
+#profilePostPhotoNames {
+    display: block;
+    color: var(--profile-post-muted);
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+#profilePostPhotoNames:empty {
+    display: none;
+}
+
+
+/* =========================================================
+   ERROR VALIDASI
+   ========================================================= */
+
+.profile-create-post .text-danger {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   TOMBOL BAGIKAN
+   ========================================================= */
+
+.profile-create-post .create-post-actions .profile-post-share-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 9px 20px;
+    margin-left: auto;
+    border: 0;
+    border-radius: 11px;
+    background: linear-gradient(
+        135deg,
+        var(--profile-post-blue),
+        #1762b3
+    );
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(40, 120, 208, 0.18);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.profile-create-post .create-post-actions .profile-post-share-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 7px 16px rgba(40, 120, 208, 0.25);
+}
+
+.profile-create-post .create-post-actions .profile-post-share-btn:active {
+    transform: translateY(0);
+}
+
+.profile-create-post .create-post-actions .profile-post-share-btn i {
+    font-size: 13px;
+}
+
+.profile-create-post .create-post-actions .profile-post-share-btn:disabled {
+    opacity: .6;
+    cursor: wait;
+    transform: none;
+}
+
+
+/* =========================================================
+   TIMELINE POSTINGAN
+   ========================================================= */
+
+.profile-post-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+}
+
+.profile-post-card {
+    width: 100%;
+    min-width: 0;
+    padding: 17px;
+    border: 1px solid #e9eef4;
+    border-radius: 16px;
+    background: #fff;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.profile-post-card:hover {
+    border-color: #dce6f1;
+    box-shadow: 0 5px 16px rgba(16, 43, 78, 0.045);
+}
+
+
+/* =========================================================
+   HEADER POSTINGAN
+   ========================================================= */
+
+.profile-post-card .profile-post-header {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 13px;
+}
+
+.profile-post-card .profile-post-avatar {
+    flex: 0 0 auto;
+    width: 40px;
+    height: 40px;
+}
+
+.profile-post-card .profile-post-author {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    gap: 3px;
+}
+
+.profile-post-card .profile-post-author strong {
+    color: var(--profile-post-navy);
+    font-size: 13px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.profile-post-card .profile-post-author span {
+    color: var(--profile-post-muted);
+    font-size: 11.5px;
+}
+
+.profile-post-card .profile-post-more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    color: #8291a2;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease;
+}
+
+.profile-post-card .profile-post-more:hover {
+    background: #f0f5fa;
+    color: var(--profile-post-blue);
+}
+
+
+/* =========================================================
+   ISI POSTINGAN
+   ========================================================= */
+
+.profile-post-card .profile-post-content {
+    margin: 0 0 14px;
+    color: #40536a;
+    font-size: 13.5px;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+
+
+/* =========================================================
+   FOTO POSTINGAN
+   ========================================================= */
+
+.profile-post-card .profile-post-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    width: 100%;
+    margin: 12px 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.profile-post-card .profile-post-media a {
+    display: block;
+    min-width: 0;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #f0f3f7;
+}
+
+.profile-post-card .profile-post-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .25s ease;
+}
+
+.profile-post-card .profile-post-media a:hover img {
+    transform: scale(1.035);
+}
+
+
+/* =========================================================
+   STATISTIK SUKA DAN KOMENTAR
+   ========================================================= */
+
+.profile-post-card .feed-post-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 11px 0;
+    margin-top: 10px;
+    border-top: 1px solid #edf0f4;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.profile-post-card .feed-post-stats button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 2px;
+    border: 0;
+    background: transparent;
+    color: #7c8b9b;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.profile-post-card .feed-post-stats button:hover {
+    color: var(--profile-post-blue);
+}
+
+.profile-post-card .post-like-count i {
+    font-size: 15px;
+}
+
+.profile-post-card .post-like-count.is-liked,
+.profile-post-card .post-like-count.is-liked i {
+    color: #e34d65;
+}
+
+.profile-post-card .post-comment-count i {
+    font-size: 14px;
+}
+
+.profile-post-card .feed-post-stats button:disabled {
+    opacity: .55;
+    cursor: wait;
+}
+
+
+/* =========================================================
+   PANEL KOMENTAR
+   ========================================================= */
+
+.profile-post-card .post-comments-panel {
+    padding-top: 13px;
+}
+
+.profile-post-card .post-comments-panel[hidden] {
+    display: none !important;
+}
+
+.profile-post-card .inline-comment-form {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+.profile-post-card .inline-comment-form textarea {
+    flex: 1;
+    min-width: 0;
+    min-height: 40px;
+    max-height: 110px;
+    padding: 10px 13px;
+    resize: vertical;
+    border: 1px solid #e5ebf2;
+    border-radius: 12px;
+    outline: none;
+    background: #f8fafd;
+    color: var(--profile-post-text);
+    font-family: inherit;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.profile-post-card .inline-comment-form textarea:focus {
+    border-color: var(--profile-post-blue);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(40, 120, 208, .08);
+}
+
+.profile-post-card .inline-comment-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    border: 0;
+    border-radius: 11px;
+    background: var(--profile-post-blue);
+    color: #fff;
+    cursor: pointer;
+}
+
+.profile-post-card .inline-comment-form button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+
+/* =========================================================
+   DAFTAR KOMENTAR
+   ========================================================= */
+
+.profile-post-card .inline-comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.profile-post-card .comment-item {
+    min-width: 0;
+}
+
+.profile-post-card .comment-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.profile-post-card .comment-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #eaf2fb;
+    color: var(--profile-post-blue);
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.profile-post-card .comment-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-post-card .comment-bubble {
+    display: inline-block;
+    max-width: 100%;
+    padding: 9px 12px;
+    border-radius: 12px;
+    background: #f3f6fa;
+    overflow-wrap: anywhere;
+}
+
+.profile-post-card .comment-bubble strong {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--profile-post-navy);
+    font-size: 11.5px;
+    font-weight: 750;
+}
+
+.profile-post-card .comment-bubble p {
+    margin: 0;
+    color: #526276;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.profile-post-card .comment-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 5px 0 0 3px;
+    color: var(--profile-post-muted);
+    font-size: 10.5px;
+}
+
+.profile-post-card .comment-meta button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--profile-post-blue);
+    font-family: inherit;
+    font-size: 10.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   BALASAN KOMENTAR
+   ========================================================= */
+
+.profile-post-card .comment-replies {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 11px 0 0 38px;
+}
+
+.profile-post-card .reply-item .comment-avatar {
+    flex-basis: 26px;
+    width: 26px;
+    height: 26px;
+    font-size: 10px;
+}
+
+.profile-post-card .reply-comment-form {
+    margin: 10px 0 0 38px;
+    width: calc(100% - 38px);
+}
+
+
+/* =========================================================
+   KONDISI KOSONG
+   ========================================================= */
+
+.profile-post-section .profile-timeline-empty {
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px dashed #dce5ef;
+    border-radius: 15px;
+    background: #fafcff;
+}
+
+.profile-post-section .timeline-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 12px;
+    border-radius: 16px;
+    background: #eaf3fc;
+    color: var(--profile-post-blue);
+    font-size: 22px;
+}
+
+.profile-post-section .profile-timeline-empty h3 {
+    margin: 0 0 7px;
+    color: var(--profile-post-navy);
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.profile-post-section .profile-timeline-empty p {
+    max-width: 390px;
+    margin: 0 auto;
+    color: var(--profile-post-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLET
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .profile-create-post,
+    .profile-post-section {
+        padding: 18px;
+        border-radius: 17px;
+    }
+
+    .profile-post-card {
+        padding: 14px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+   ========================================================= */
+
+@media (max-width: 576px) {
+
+    .profile-create-post,
+    .profile-post-section {
+        padding: 15px;
+        margin-bottom: 14px;
+        border-radius: 15px;
+    }
+
+    .profile-create-post .profile-timeline-heading h2,
+    .profile-post-section .profile-timeline-heading h2 {
+        font-size: 15px;
+    }
+
+    .profile-create-post .profile-timeline-heading span,
+    .profile-post-section .profile-timeline-heading span {
+        font-size: 11.5px;
+    }
+
+    .profile-create-post .create-post-input {
+        gap: 9px;
+    }
+
+    .profile-create-post .create-post-avatar {
+        width: 35px;
+        height: 35px;
+    }
+
+    .profile-create-post .create-post-input textarea {
+        min-height: 85px;
+        padding: 11px;
+        font-size: 12.5px;
+    }
+
+    .profile-create-post .create-post-actions {
+        gap: 10px;
+        padding-top: 12px;
+    }
+
+    .profile-create-post .create-post-actions label {
+        min-height: 36px;
+        padding: 8px 12px;
+        gap: 6px;
+        font-size: 11px;
+    }
+
+    .profile-create-post .create-post-actions .profile-post-share-btn {
+        min-height: 36px;
+        padding: 8px 15px;
+        font-size: 11.5px;
+    }
+
+    .profile-post-card {
+        padding: 12px;
+        border-radius: 13px;
+    }
+
+    .profile-post-card .profile-post-content {
+        font-size: 12.5px;
+    }
+
+    .profile-post-card .profile-post-media {
+        gap: 5px;
+        border-radius: 9px;
+    }
+
+    .profile-post-card .feed-post-stats button {
+        font-size: 11px;
+    }
+
+    .profile-post-card .comment-replies {
+        margin-left: 25px;
+    }
+
+    .profile-post-card .reply-comment-form {
+        margin-left: 25px;
+        width: calc(100% - 25px);
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .profile-create-post,
+    .profile-post-section {
+        padding: 12px;
+    }
+
+    .profile-create-post .create-post-actions {
+        gap: 8px;
+    }
+
+    .profile-create-post .create-post-actions label {
+        min-height: 34px;
+        padding: 7px 10px;
+        font-size: 10px;
+    }
+
+    .profile-create-post .create-post-actions .profile-post-share-btn {
+        min-height: 34px;
+        padding: 7px 12px;
+        font-size: 10.5px;
+    }
+
+}

@@ -1,0 +1,857 @@
+
+/* =====================================================
+   PANGLIMA - GLOBAL STYLESHEET
+   Tema dan komponen bersama
+===================================================== */
+
+:root {
+    --panglima-navy: #102b4e;
+    --panglima-blue: #2878d0;
+    --panglima-blue-dark: #1769aa;
+    --panglima-gold: #f4c66a;
+    --panglima-bg: #f1f5f9;
+    --panglima-white: #ffffff;
+    --panglima-text: #263445;
+    --panglima-muted: #718096;
+    --panglima-border: #e5eaf1;
+    --panglima-green: #239b75;
+    --panglima-purple: #8064c7;
+    --panglima-radius: 16px;
+    --panglima-shadow: 0 4px 18px rgba(16,43,78,.08);
+    --panglima-transition: all .25s ease;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--panglima-text);
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* KOMPONEN BERSAMA */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: var(--panglima-transition);
+}
+
+.btn-gold {
+    color: var(--panglima-navy);
+    background: var(--panglima-gold);
+}
+
+.btn-gold:hover {
+    color: var(--panglima-navy);
+    background: #ffda8b;
+    transform: translateY(-2px);
+}
+
+.btn-large {
+    padding: 13px 23px;
+    font-size: 14px;
+}
+
+.btn-outline-light {
+    color: white;
+    border: 1px solid rgba(255,255,255,.65);
+    background: transparent;
+}
+
+.btn-outline-light:hover {
+    color: var(--panglima-navy);
+    background: white;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--panglima-blue);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.brand-mark {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: var(--panglima-navy);
+    color: var(--panglima-gold);
+    font-size: 22px;
+}
+
+.brand strong {
+    display: block;
+    color: var(--panglima-navy);
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.brand small {
+    display: block;
+    color: var(--panglima-muted);
+    font-size: 10px;
+}
+
+.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+
+/* =========================================
+   HEADER UTAMA PANGLIMA - GLOBAL
+   Digunakan di seluruh halaman anggota
+========================================= */
+
+.top-header {
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+    width: 100%;
+    min-height: 70px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 28px;
+    background: var(--panglima-navy);
+    box-shadow: 0 3px 14px rgba(0,0,0,.12);
+}
+
+.top-header-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    flex-shrink: 0;
+    color: white;
+    text-decoration: none;
+}
+
+.top-header-brand:hover {
+    color: white;
+}
+
+.top-header-brand .brand-mark {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    color: var(--panglima-navy);
+    background: var(--panglima-gold);
+}
+
+.top-header-brand .brand-text strong,
+.top-header-brand .brand-text small {
+    display: block;
+}
+
+.top-header-brand .brand-text strong {
+    color: white;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.top-header-brand .brand-text small {
+    color: rgba(255,255,255,.75);
+    font-size: 10px;
+}
+
+.top-header-nav {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    height: 100%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.top-nav-item {
+    width: 48px;
+    height: 44px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: rgba(255,255,255,.75);
+    font-size: 21px;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.top-nav-item:hover,
+.top-nav-item.active {
+    color: var(--panglima-gold);
+    text-decoration: none;
+}
+
+.top-nav-item.active::after {
+    display: none;
+    content: none;
+}
+
+.top-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.top-header .icon-button {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 50%;
+    background: rgba(255,255,255,.1);
+    color: white;
+}
+
+.top-header .header-account {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.top-header .header-account .avatar.avatar-sm {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    flex: 0 0 34px;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.top-header .header-account .avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.top-header .header-account-name {
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.top-header .menu-toggle {
+    display: none;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 9px;
+    background: rgba(255,255,255,.13);
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* HEADER MOBILE */
+@media (max-width: 700px) {
+    .top-header {
+        min-height: 62px;
+        padding: 9px 12px;
+        gap: 8px;
+    }
+
+    .top-header-brand {
+        gap: 7px;
+    }
+
+    .top-header-brand .brand-mark {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .top-header-brand .brand-text strong {
+        font-size: 14px;
+    }
+
+    .top-header-brand .brand-text small {
+        font-size: 8px;
+    }
+
+    .top-header-nav {
+        display: none;
+    }
+
+    .top-header-actions {
+        gap: 6px;
+    }
+
+    .top-header .icon-button {
+        width: 32px;
+        height: 32px;
+        flex: 0 0 32px;
+    }
+
+    .top-header .header-account .avatar.avatar-sm {
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
+    }
+
+    .top-header .header-account-name {
+        display: none;
+    }
+
+    .top-header .menu-toggle {
+        display: inline-flex;
+        flex: 0 0 35px;
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* HEADER HP KECIL */
+@media (max-width: 380px) {
+    .top-header {
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .top-header-actions {
+        gap: 4px;
+    }
+
+    .top-header-brand .brand-text small {
+        display: none;
+    }
+}
+
+/* MENU NAVIGASI MOBILE SAAT DIBUKA */
+@media (max-width: 700px) {
+    .top-header-nav.show {
+        position: absolute;
+        top: 62px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: auto;
+        transform: none;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px;
+        background: var(--panglima-navy);
+        z-index: 1051;
+    }
+
+    .top-header-nav.show .top-nav-item {
+        width: 100%;
+        justify-content: flex-start;
+        padding: 10px 14px;
+    }
+}
+
+/* HILANGKAN GARIS BAWAH NAVIGASI */
+.top-header .top-header-nav .top-nav-item,
+.top-header .top-header-nav .top-nav-item:hover,
+.top-header .top-header-nav .top-nav-item:focus,
+.top-header .top-header-nav .top-nav-item:active,
+.top-header .top-header-nav .top-nav-item.active {
+    text-decoration: none !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
+}
+
+.top-header .top-header-nav .top-nav-item::before,
+.top-header .top-header-nav .top-nav-item::after {
+    display: none !important;
+    content: none !important;
+}
+
+
+/* =====================================================
+   PANGLIMA - GLOBAL SIDEBAR
+===================================================== */
+
+.global-sidebar {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    bottom: 0;
+    width: 248px;
+    height: calc(100vh - 70px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1040;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 22px 16px;
+    background: #fff;
+    border-right: 1px solid #e8edf3;
+    box-shadow: 3px 0 14px rgba(16,43,78,.05);
+}
+
+.global-sidebar .main-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.global-sidebar .main-nav .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 11px 12px;
+    color: #34445a;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 9px;
+}
+
+.global-sidebar .main-nav .nav-link:hover,
+.global-sidebar .main-nav .nav-link.active {
+    color: #102b4e;
+    background: #edf4fc;
+}
+
+.global-sidebar .main-nav .nav-link i {
+    width: 20px;
+    font-size: 17px;
+    text-align: center;
+}
+
+.global-sidebar .sidebar-level-card {
+    padding: 16px;
+    border-radius: 14px;
+    background: #eaf3ff;
+}
+
+.global-sidebar .sidebar-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.global-sidebar .level-identity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.global-sidebar .level-identity strong,
+.global-sidebar .level-identity small {
+    display: block;
+}
+
+.global-sidebar .level-identity strong {
+    color: #102b4e;
+    font-size: 14px;
+}
+
+.global-sidebar .level-identity small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.global-sidebar .sidebar-note {
+    margin: 12px 0 0;
+    color: #52657d;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.global-sidebar .sidebar-footer {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid #e8edf3;
+    color: #52657d;
+    font-size: 12px;
+}
+
+.global-sidebar .sidebar-footer > span,
+.global-sidebar .sidebar-footer > small {
+    display: block;
+}
+
+.global-sidebar .sidebar-footer > small {
+    margin-top: 4px;
+    color: #8290a1;
+}
+
+.global-sidebar .sidebar-footer form {
+    margin-top: 16px;
+}
+
+.global-sidebar .logout-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    padding: 10px 12px;
+    color: #b42318;
+    background: #fff5f4;
+    border: 0;
+    border-radius: 9px;
+    text-align: left;
+}
+
+/* OVERLAY */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 70px 0 0;
+    z-index: 1200;
+    background: rgba(16,30,48,.45);
+}
+
+/* DESKTOP */
+/* DESKTOP: SIDEBAR TIDAK DITAMPILKAN */
+@media (min-width: 1101px) {
+    .global-sidebar {
+        display: none !important;
+    }
+
+    .sidebar-overlay {
+        display: none !important;
+    }
+
+    .top-header .menu-toggle {
+        display: none !important;
+    }
+
+    .app-shell .page-grid {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+}
+
+/* TABLET DAN HP */
+@media (max-width: 1100px) {
+    .global-sidebar {
+        top: 62px;
+        width: 280px;
+        max-width: 85vw;
+        height: calc(100vh - 62px);
+        z-index: 1201;
+        transform: translateX(-105%);
+        visibility: hidden;
+        transition: transform .3s ease, visibility .3s ease;
+    }
+
+    .global-sidebar.active {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .sidebar-overlay {
+        inset: 62px 0 0;
+    }
+
+    .sidebar-overlay.active {
+        display: block;
+    }
+
+    .top-header .menu-toggle {
+        display: inline-flex !important;
+    }
+
+    .app-shell .page-grid {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+}
+
+/* HP */
+@media (max-width: 700px) {
+    .global-sidebar {
+        padding: 20px 16px;
+    }
+
+    body.sidebar-open {
+        overflow: hidden;
+    }
+}
+
+
+@media (max-width: 700px) {
+    .global-sidebar {
+        width: 280px !important;
+        max-width: 85vw;
+        padding: 20px 16px;
+    }
+
+    body.sidebar-open {
+        overflow: hidden;
+    }
+}
+
+
+/* DROPDOWN MENU AKUN */
+.header-account {
+    position: relative;
+}
+
+.account-menu-toggle {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    color: inherit;
+}
+
+.account-menu-toggle > i {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.account-dropdown {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 190px;
+    padding: 7px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(16, 43, 78, .14);
+    z-index: 1100;
+    display: none;
+}
+
+.account-dropdown.show {
+    display: block;
+}
+
+.account-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    padding: 11px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #26364a;
+    text-decoration: none;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.account-dropdown-item:hover {
+    background: #f1f5f9;
+    color: #102b4e;
+}
+
+.account-dropdown-item i {
+    font-size: 17px;
+}
+
+.account-dropdown-divider {
+    height: 1px;
+    margin: 5px 0;
+    background: #e5e7eb;
+}
+
+.account-dropdown-item.logout {
+    color: #dc3545;
+}
+
+.account-dropdown form {
+    margin: 0;
+}
+
+/* =========================================
+   GLOBAL FOOTER PANGLIMA
+========================================= */
+
+.panglima-footer {
+    width: 100%;
+    margin-top: 40px;
+    padding: 18px 24px;
+    background: #102b4e;
+    color: rgba(255, 255, 255, .75);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+}
+
+.panglima-footer-inner {
+    max-width: 1440px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-divider {
+    margin: 0 7px;
+    color: rgba(255, 255, 255, .35);
+}
+
+.panglima-footer-credit {
+    color: #f4c66a;
+}
+
+.panglima-footer-credit strong {
+    font-weight: 700;
+}
+
+@media (max-width: 576px) {
+    .panglima-footer {
+        padding: 16px;
+        text-align: center;
+    }
+
+    .panglima-footer-inner {
+        flex-direction: column;
+        gap: 7px;
+    }
+}
+
+/* ==========================================
+   FOOTER GLOBAL PANGLIMA
+========================================== */
+
+.panglima-footer {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin-top: 30px;
+    padding: 17px 24px;
+    background: #102b4e;
+    color: rgba(255,255,255,.8);
+    font-size: 12px;
+}
+
+.panglima-footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.panglima-footer-credit {
+    color: #f4c66a;
+    text-align: right;
+}
+
+.panglima-footer-credit i {
+    color: #e97979;
+    margin: 0 3px;
+}
+
+.panglima-footer-credit strong {
+    color: #fff;
+}
+
+@media (max-width: 700px) {
+    .panglima-footer {
+        margin-top: 20px;
+        padding: 17px 12px calc(85px + env(safe-area-inset-bottom));
+        text-align: center;
+    }
+
+    .panglima-footer-inner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 7px;
+    }
+
+    .panglima-footer-inner > span {
+        display: block;
+        width: 100%;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    .panglima-footer-credit {
+        white-space: normal;
+    }
+}
+
+/* Hilangkan celah sebelum footer */
+.panglima-footer {
+    margin-top: 0 !important;
+    border-top: none !important;
+}
+
+body {
+    background: #fff;
+}
+
+.panglima-footer {
+    width: 100%;
+}
+

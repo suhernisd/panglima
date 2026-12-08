@@ -1,0 +1,259 @@
+
+/* =========================================
+   AI PANDU - FLOATING CHAT
+========================================= */
+
+#ai-pandu {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1080;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Tombol ikon mengambang */
+.ai-chat-floating {
+    position: relative;
+    width: 62px;
+    height: 62px;
+    border: 0;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #102b4e, #2878d0);
+    color: #f4c66a;
+    font-size: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(16, 43, 78, .3);
+    cursor: pointer;
+    animation: ai-float 3s ease-in-out infinite;
+    transition: transform .25s, box-shadow .25s;
+}
+
+.ai-chat-floating:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 30px rgba(16, 43, 78, .4);
+}
+
+.ai-chat-floating i {
+    position: relative;
+    z-index: 2;
+}
+
+.ai-chat-pulse {
+    position: absolute;
+    inset: 0;
+    border: 2px solid #f4c66a;
+    border-radius: 50%;
+    animation: ai-pulse 2s ease-out infinite;
+}
+
+@keyframes ai-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+@keyframes ai-pulse {
+    0% { transform: scale(1); opacity: .7; }
+    100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* Panel chat */
+.ai-chat-panel {
+    position: absolute;
+    right: 0;
+    bottom: 78px;
+    width: 360px;
+    height: 500px;
+    max-height: calc(100vh - 120px);
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 12px 45px rgba(16, 43, 78, .2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px) scale(.97);
+    transform-origin: bottom right;
+    transition: opacity .25s, transform .25s, visibility .25s;
+}
+
+.ai-chat-panel.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+/* Header */
+.ai-chat-header {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px;
+    background: #102b4e;
+    color: #fff;
+}
+
+.ai-chat-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f4c66a;
+    color: #102b4e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.ai-chat-heading {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.ai-chat-heading strong {
+    font-size: 14px;
+}
+
+.ai-chat-heading small {
+    font-size: 11px;
+    color: #d5e0ec;
+}
+
+.ai-chat-header button {
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 18px;
+}
+
+/* Area percakapan */
+.ai-chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    background: #f6f8fb;
+}
+
+.ai-chat-welcome {
+    display: inline-block;
+    max-width: 90%;
+    padding: 12px 14px;
+    border-radius: 4px 14px 14px 14px;
+    background: #fff;
+    color: #334155;
+    font-size: 13px;
+    line-height: 1.6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+}
+
+/* Pesan percakapan */
+.ai-chat-message {
+    max-width: 85%;
+    width: fit-content;
+    padding: 10px 13px;
+    margin-bottom: 10px;
+    border-radius: 13px;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.ai-chat-user {
+    margin-left: auto;
+    background: #102b4e;
+    color: #fff;
+    border-bottom-right-radius: 4px;
+}
+
+.ai-chat-bot {
+    margin-right: auto;
+    background: #fff;
+    color: #334155;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+}
+
+/* Input */
+.ai-chat-form {
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    border-top: 1px solid #edf0f4;
+    background: #fff;
+}
+
+.ai-chat-form input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #e1e7ef;
+    border-radius: 22px;
+    padding: 10px 14px;
+    font-size: 13px;
+    outline: none;
+}
+
+.ai-chat-form input:focus {
+    border-color: #2878d0;
+}
+
+.ai-chat-form button {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #102b4e;
+    color: #f4c66a;
+}
+
+/* Footer */
+.ai-chat-footer {
+    padding: 7px;
+    text-align: center;
+    font-size: 10px;
+    color: #8492a6;
+    background: #fff;
+}
+
+/* Tampilan HP */
+@media (max-width: 576px) {
+    #ai-pandu {
+        right: 15px;
+        bottom: 85px;
+        z-index: 99999;
+    }
+
+    .ai-chat-floating {
+        width: 52px;
+        height: 52px;
+        font-size: 22px;
+    }
+
+    .ai-chat-panel {
+        position: fixed;
+        right: 10px;
+        left: 10px;
+        bottom: 145px;
+        width: auto;
+        height: min(480px, calc(100dvh - 170px));
+        max-height: none;
+        transform-origin: bottom center;
+        z-index: 99999;
+    }
+}
+
+/* Hormati pengaturan pengurangan animasi */
+@media (prefers-reduced-motion: reduce) {
+    .ai-chat-floating,
+    .ai-chat-pulse {
+        animation: none;
+    }
+
+    .ai-chat-panel {
+        transition: none;
+    }
+}

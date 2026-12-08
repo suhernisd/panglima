@@ -1,0 +1,964 @@
+
+/* =========================================================
+   PANGLIMA - HOME TIMELINE
+   Khusus form status dan linimasa komunitas
+   Tidak mengubah komponen beranda lainnya
+========================================================= */
+
+.app-shell #komunitas {
+    margin-top: 24px;
+    min-width: 0;
+}
+
+/* =========================
+   NOTIFIKASI
+========================= */
+
+.app-shell #komunitas > .alert {
+    margin-bottom: 14px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+/* =========================
+   FORM STATUS / COMPOSER
+========================= */
+
+.app-shell #komunitas .post-composer {
+    padding: 18px;
+    margin-bottom: 18px;
+    border: 1px solid #e8edf3;
+    border-radius: 17px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(16, 43, 78, .045);
+}
+
+.app-shell #komunitas .composer-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.app-shell #komunitas .composer-user-info {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.app-shell #komunitas .composer-user-info strong {
+    color: #102b4e;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.app-shell #komunitas .composer-user-info span {
+    color: #8995a7;
+    font-size: 11px;
+}
+
+.app-shell #komunitas .composer-form {
+    margin-top: 15px;
+}
+
+.app-shell #komunitas .composer-form textarea {
+    display: block;
+    width: 100%;
+    min-height: 88px;
+    resize: vertical;
+    padding: 14px 15px;
+    border: 1px solid #edf0f4;
+    border-radius: 13px;
+    outline: none;
+    background: #f7f9fc;
+    color: #26384e;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.65;
+    transition: border-color .2s ease, background .2s ease,
+                box-shadow .2s ease;
+}
+
+.app-shell #komunitas .composer-form textarea::placeholder {
+    color: #98a3b2;
+}
+
+.app-shell #komunitas .composer-form textarea:focus {
+    border-color: #8db8e8;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(40, 120, 208, .09);
+}
+
+.app-shell #komunitas .composer-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #edf0f4;
+}
+
+.app-shell #komunitas .composer-photo-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 8px 13px;
+    border: 1px solid #e3edf8;
+    border-radius: 10px;
+    background: #f3f8ff;
+    color: #2878d0;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.app-shell #komunitas .composer-photo-button:hover {
+    border-color: #2878d0;
+    background: #e8f2ff;
+}
+
+.app-shell #komunitas .composer-photo-button i {
+    font-size: 17px;
+}
+
+.app-shell #komunitas .composer-actions .btn {
+    min-height: 38px;
+    padding: 8px 17px;
+    border: 0;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.app-shell #komunitas .composer-actions .btn-gold {
+    background: #f4c66a;
+    color: #102b4e;
+    box-shadow: 0 3px 8px rgba(177, 138, 53, .12);
+}
+
+.app-shell #komunitas .composer-actions .btn-gold:hover {
+    background: #eab84e;
+    color: #102b4e;
+    transform: translateY(-1px);
+}
+
+.app-shell #komunitas .composer-note {
+    margin: 11px 0 0;
+    color: #929dad;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.app-shell #komunitas .composer-note i {
+    margin-right: 4px;
+}
+
+/* Preview foto unggahan */
+
+.app-shell #komunitas .community-photo-preview {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.app-shell #komunitas .community-photo-preview:empty {
+    display: none;
+}
+
+.app-shell #komunitas .community-photo-preview img {
+    width: 100%;
+    height: 85px;
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+/* =========================
+   HEADER LINIMASA
+========================= */
+
+.app-shell #komunitas .community-feed {
+    padding: 0;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.app-shell #komunitas .feed-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    padding: 0 2px 12px;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.app-shell #komunitas .feed-heading .eyebrow {
+    display: block;
+    margin-bottom: 4px;
+    color: #b18431;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+}
+
+.app-shell #komunitas .feed-heading h3 {
+    margin: 0 0 4px;
+    color: #102b4e;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -.3px;
+}
+
+.app-shell #komunitas .feed-heading > div > span:last-child {
+    color: #8995a7;
+    font-size: 11px;
+}
+
+/* =========================
+   KARTU POSTINGAN
+========================= */
+
+.app-shell #komunitas .feed-post {
+    min-width: 0;
+    margin-bottom: 14px;
+    padding: 17px;
+    overflow: hidden;
+    border: 1px solid #e9edf2;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(16, 43, 78, .035);
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.app-shell #komunitas .feed-post:hover {
+    border-color: #d8e5f3;
+    box-shadow: 0 5px 17px rgba(16, 43, 78, .055);
+}
+
+/* Identitas anggota */
+
+.app-shell #komunitas .feed-post-header {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+.app-shell #komunitas .feed-post-header > * {
+    flex-shrink: 0;
+}
+
+.app-shell #komunitas .feed-author {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.app-shell #komunitas .feed-author strong {
+    overflow: hidden;
+    color: #102b4e;
+    font-size: 13px;
+    font-weight: 750;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.app-shell #komunitas .feed-author span {
+    color: #929dad;
+    font-size: 10px;
+}
+
+/* Isi postingan */
+
+.app-shell #komunitas .feed-post-body {
+    margin-top: 13px;
+    color: #35465b;
+    font-size: 13px;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+
+/* Foto postingan */
+
+.app-shell #komunitas .feed-post-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 13px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.app-shell #komunitas .feed-media-item {
+    display: block;
+    min-width: 0;
+    height: 190px;
+    overflow: hidden;
+    background: #f0f3f7;
+}
+
+.app-shell #komunitas .feed-media-item:only-child {
+    grid-column: 1 / -1;
+    height: auto;
+    max-height: 430px;
+}
+
+.app-shell #komunitas .feed-media-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .25s ease;
+}
+
+.app-shell #komunitas .feed-media-item:hover img {
+    transform: scale(1.025);
+}
+
+.app-shell #komunitas .feed-media-item:only-child img {
+    max-height: 430px;
+    object-fit: contain;
+    background: #f5f7fa;
+}
+
+/* Jumlah interaksi */
+
+.app-shell #komunitas .feed-post-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 13px;
+    padding-bottom: 11px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.app-shell #komunitas .feed-post-stats span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #8995a7;
+    font-size: 10px;
+}
+
+.app-shell #komunitas .feed-post-stats i {
+    color: #2878d0;
+    font-size: 13px;
+}
+
+/* Aksi postingan */
+
+.app-shell #komunitas .feed-post-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 9px;
+}
+
+.app-shell #komunitas .feed-post-actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 36px;
+    border-radius: 9px;
+    color: #65758a;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.app-shell #komunitas .feed-post-actions a:hover {
+    background: #f0f6fd;
+    color: #2878d0;
+}
+
+.app-shell #komunitas .feed-post-actions a i {
+    font-size: 15px;
+}
+
+/* =========================
+   KOSONG / BELUM ADA POST
+========================= */
+
+.app-shell #komunitas .empty-state {
+    min-height: 185px;
+    padding: 28px 20px;
+    border: 1px dashed #dce4ed;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: none;
+}
+
+.app-shell #komunitas .empty-state > i {
+    margin-bottom: 10px;
+    color: #2878d0;
+    font-size: 30px;
+}
+
+.app-shell #komunitas .empty-state h4 {
+    margin: 0 0 6px;
+    color: #102b4e;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.app-shell #komunitas .empty-state p {
+    max-width: 340px;
+    margin: 0;
+    color: #8995a7;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* Pagination */
+
+.app-shell #komunitas .feed-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.app-shell #komunitas .feed-pagination nav {
+    width: 100%;
+}
+
+.app-shell #komunitas .feed-pagination .pagination {
+    justify-content: center;
+    gap: 4px;
+}
+
+.app-shell #komunitas .feed-pagination .page-link {
+    border-radius: 8px;
+    color: #2878d0;
+    font-size: 11px;
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 991.98px) {
+    .app-shell #komunitas .feed-media-item {
+        height: 165px;
+    }
+}
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 700px) {
+    .app-shell #komunitas {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .app-shell #komunitas .post-composer {
+        padding: 14px;
+        margin-bottom: 15px;
+        border-radius: 14px;
+    }
+
+    .app-shell #komunitas .composer-header {
+        gap: 9px;
+    }
+
+    .app-shell #komunitas .composer-user-info strong {
+        font-size: 13px;
+    }
+
+    .app-shell #komunitas .composer-user-info span {
+        font-size: 10px;
+    }
+
+    .app-shell #komunitas .composer-form {
+        margin-top: 12px;
+    }
+
+    .app-shell #komunitas .composer-form textarea {
+        min-height: 76px;
+        padding: 12px;
+        border-radius: 11px;
+        font-size: 13px;
+    }
+
+    .app-shell #komunitas .composer-actions {
+        margin-top: 9px;
+        padding-top: 10px;
+    }
+
+    .app-shell #komunitas .composer-photo-button {
+        min-height: 36px;
+        padding: 7px 11px;
+        font-size: 11px;
+    }
+
+    .app-shell #komunitas .composer-actions .btn {
+        min-height: 36px;
+        padding: 7px 13px;
+        font-size: 11px;
+    }
+
+    .app-shell #komunitas .composer-note {
+        font-size: 9px;
+    }
+
+    .app-shell #komunitas .community-photo-preview {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .app-shell #komunitas .community-photo-preview img {
+        height: 75px;
+    }
+
+    .app-shell #komunitas .feed-heading {
+        margin-bottom: 11px;
+        padding-bottom: 10px;
+    }
+
+    .app-shell #komunitas .feed-heading h3 {
+        font-size: 17px;
+    }
+
+    .app-shell #komunitas .feed-heading > div > span:last-child {
+        font-size: 10px;
+    }
+
+    .app-shell #komunitas .feed-post {
+        margin-bottom: 11px;
+        padding: 13px;
+        border-radius: 13px;
+    }
+
+    .app-shell #komunitas .feed-post-header {
+        gap: 9px;
+    }
+
+    .app-shell #komunitas .feed-author strong {
+        font-size: 12px;
+    }
+
+    .app-shell #komunitas .feed-author span {
+        font-size: 9px;
+    }
+
+    .app-shell #komunitas .feed-post-body {
+        margin-top: 11px;
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .app-shell #komunitas .feed-post-media {
+        gap: 3px;
+        margin-top: 11px;
+        border-radius: 9px;
+    }
+
+    .app-shell #komunitas .feed-media-item {
+        height: 125px;
+    }
+
+    .app-shell #komunitas .feed-media-item:only-child {
+        max-height: 340px;
+    }
+
+    .app-shell #komunitas .feed-media-item:only-child img {
+        max-height: 340px;
+    }
+
+    .app-shell #komunitas .feed-post-stats {
+        margin-top: 10px;
+        padding-bottom: 9px;
+    }
+
+    .app-shell #komunitas .feed-post-stats span {
+        font-size: 9px;
+    }
+
+    .app-shell #komunitas .feed-post-actions {
+        padding-top: 7px;
+    }
+
+    .app-shell #komunitas .feed-post-actions a {
+        min-height: 35px;
+        font-size: 10px;
+    }
+
+    .app-shell #komunitas .empty-state {
+        min-height: 160px;
+        padding: 22px 14px;
+    }
+}
+
+/* HP kecil */
+
+@media (max-width: 380px) {
+    .app-shell #komunitas .post-composer {
+        padding: 12px;
+    }
+
+    .app-shell #komunitas .feed-post {
+        padding: 11px;
+    }
+
+    .app-shell #komunitas .feed-media-item {
+        height: 105px;
+    }
+
+    .app-shell #komunitas .composer-note {
+        line-height: 1.45;
+    }
+}
+
+/* =====================================================
+   PANGLIMA - INTERAKSI KOMENTAR DAN LIKE
+===================================================== */
+
+.feed-post-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.post-like-count {
+    color: #d94b61;
+    font-size: 13px;
+}
+
+.post-comment-count {
+    border: 0;
+    background: transparent;
+    color: #64748b;
+    font-size: 13px;
+    padding: 0;
+}
+
+.post-comment-count:hover {
+    color: #2878d0;
+}
+
+.feed-post-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid #edf0f4;
+    margin-top: 12px;
+    padding-top: 8px;
+    gap: 8px;
+}
+
+.post-action-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background .2s ease, color .2s ease;
+}
+
+.post-action-button:hover {
+    background: #f1f5f9;
+    color: #2878d0;
+}
+
+.post-action-button i {
+    font-size: 17px;
+}
+
+.post-action-button.is-liked {
+    color: #df4961;
+}
+
+.post-action-button:disabled {
+    opacity: .55;
+    cursor: wait;
+}
+
+/* PANEL KOMENTAR */
+
+.post-comments-panel {
+    border-top: 1px solid #edf0f4;
+    margin-top: 8px;
+    padding-top: 14px;
+}
+
+.post-comments-panel[hidden] {
+    display: none !important;
+}
+
+.inline-comment-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 9px;
+    margin-bottom: 16px;
+}
+
+.inline-comment-form textarea {
+    flex: 1;
+    min-width: 0;
+    min-height: 40px;
+    max-height: 120px;
+    resize: vertical;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    background: #f8fafc;
+    padding: 10px 14px;
+    color: #334155;
+    font-size: 13px;
+    outline: none;
+}
+
+.inline-comment-form textarea:focus {
+    border-color: #2878d0;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(40, 120, 208, .08);
+}
+
+.inline-comment-form button {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 50%;
+    background: #2878d0;
+    color: #fff;
+    font-size: 15px;
+}
+
+.inline-comment-form button:hover {
+    background: #102b4e;
+}
+
+.inline-comment-form button:disabled {
+    opacity: .5;
+    cursor: wait;
+}
+
+/* ITEM KOMENTAR */
+
+.inline-comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.comment-item {
+    min-width: 0;
+}
+
+.comment-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.comment-avatar {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e8f0fa;
+    color: #2878d0;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.comment-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.comment-bubble {
+    display: inline-block;
+    max-width: 100%;
+    padding: 9px 13px;
+    border-radius: 4px 14px 14px 14px;
+    background: #f1f5f9;
+    overflow-wrap: anywhere;
+}
+
+.comment-bubble strong {
+    display: block;
+    margin-bottom: 3px;
+    color: #24364b;
+    font-size: 12px;
+}
+
+.comment-bubble p {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+.comment-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 5px 0 0 4px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.comment-meta button {
+    border: 0;
+    background: transparent;
+    color: #2878d0;
+    padding: 0;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.comment-meta button:hover {
+    color: #102b4e;
+}
+
+/* BALASAN */
+
+.comment-replies {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 12px 0 0 40px;
+    padding-left: 12px;
+    border-left: 2px solid #e5edf6;
+}
+
+.reply-item .comment-avatar {
+    width: 28px;
+    height: 28px;
+    flex-basis: 28px;
+    font-size: 11px;
+}
+
+.reply-comment-form {
+    margin: 10px 0 12px 40px;
+}
+
+.reply-form-container:empty {
+    display: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+    .feed-post-actions {
+        gap: 4px;
+    }
+
+    .post-action-button {
+        padding: 9px 6px;
+        font-size: 13px;
+    }
+
+    .post-action-button i {
+        font-size: 16px;
+    }
+
+    .comment-replies {
+        margin-left: 22px;
+        padding-left: 9px;
+    }
+
+    .reply-comment-form {
+        margin-left: 22px;
+    }
+
+    .comment-bubble {
+        padding: 8px 11px;
+    }
+
+    .comment-bubble p {
+        font-size: 12px;
+    }
+}
+
+
+/* Samakan ukuran statistik suka dan komentar */
+.app-shell #komunitas .feed-post-stats .post-like-count,
+.app-shell #komunitas .feed-post-stats .post-comment-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.app-shell #komunitas .feed-post-stats .post-comment-count {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .app-shell #komunitas .feed-post-stats .post-like-count,
+    .app-shell #komunitas .feed-post-stats .post-comment-count {
+        font-size: 10px;
+    }
+}
+
+/* Tombol suka berupa ikon hati pada statistik */
+.app-shell #komunitas .post-like-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #64748b;
+    font: inherit;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.app-shell #komunitas .post-like-count i {
+    color: #94a3b8;
+    transition: color .2s ease, transform .2s ease;
+}
+
+.app-shell #komunitas .post-like-count.is-liked i {
+    color: #df4961;
+}
+
+.app-shell #komunitas .post-like-count:active i {
+    transform: scale(1.2);
+}
+
+.app-shell #komunitas .post-like-count:disabled {
+    opacity: .6;
+    cursor: wait;
+}

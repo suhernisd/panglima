@@ -1,0 +1,538 @@
+
+/* =====================================================
+   PANGLIMA GAME ARCADE
+   Compact Gaming Interface
+===================================================== */
+
+.panglima-game-center {
+    --arcade-navy: #102b4e;
+    --arcade-blue: #2878d0;
+    --arcade-cyan: #65c7ff;
+    --arcade-gold: #f4c66a;
+    --arcade-dark: #09182b;
+
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 24px;
+    color: #eaf3ff;
+}
+
+
+/* =====================================================
+   COMPACT ARCADE HEADER - ONE UNIFIED SECTION
+===================================================== */
+
+.panglima-game-center .game-library-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+    background:
+        radial-gradient(circle at 85% 50%, rgba(40, 120, 208, .22), transparent 35%),
+        linear-gradient(110deg, #102b4e, #142f50 65%, #0d2440);
+    border: 1px solid rgba(101, 199, 255, .25);
+    border-radius: 14px;
+    box-shadow: 0 7px 22px rgba(5, 20, 40, .18);
+}
+
+.panglima-game-center .game-library-heading > div:first-child > div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 5px;
+    color: #65c7ff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.panglima-game-center .game-library-heading h1 {
+    margin: 0 0 4px;
+    color: #fff;
+    font-size: clamp(23px, 3vw, 30px);
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.panglima-game-center .game-library-heading p {
+    margin: 0;
+    color: #b6cbe2;
+    font-size: 12px;
+}
+
+.panglima-game-center .game-count {
+    flex-shrink: 0;
+    min-width: 82px;
+    padding: 10px 13px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(5, 19, 36, .42);
+    border: 1px solid rgba(101, 199, 255, .3);
+    border-radius: 10px;
+}
+
+.panglima-game-center .game-count strong {
+    color: #f4c66a;
+    font-size: 25px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.panglima-game-center .game-count span {
+    margin-top: 4px;
+    color: #c4d8ec;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: .8px;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+    .panglima-game-center .game-library-heading {
+        padding: 14px;
+        gap: 8px;
+        border-radius: 11px;
+    }
+
+    .panglima-game-center .game-library-heading h1 {
+        font-size: 21px;
+    }
+
+    .panglima-game-center .game-library-heading p {
+        max-width: 220px;
+        font-size: 10px;
+    }
+
+    .panglima-game-center .game-count {
+        min-width: 65px;
+        padding: 8px;
+    }
+
+    .panglima-game-center .game-count strong {
+        font-size: 21px;
+    }
+}
+
+/* SECTION HEADING */
+
+.panglima-game-center .game-library-section h2 {
+    color: #fff;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: .5px;
+}
+
+.panglima-game-center .game-library-section h2 i {
+    margin-right: 7px;
+    color: var(--arcade-gold);
+}
+
+.panglima-game-center .game-library-section small {
+    color: #9eb5d0;
+    font-size: 12px;
+}
+
+/* GAME GRID */
+
+.panglima-game-center .game-arcade-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* GAME CARD */
+
+.panglima-game-center .arcade-game-card {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+    background: linear-gradient(155deg, #173758, #0d2037 75%);
+    border: 1px solid rgba(101, 199, 255, .2);
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .16);
+    transition: transform .25s ease, border-color .25s ease,
+                box-shadow .25s ease;
+}
+
+.panglima-game-center .arcade-game-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--arcade-cyan);
+    box-shadow: 0 12px 30px rgba(40, 120, 208, .23),
+                0 0 14px rgba(101, 199, 255, .1);
+}
+
+/* COVER */
+
+.panglima-game-center .arcade-game-cover {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 45%, #245b91, #0b1a2e 75%);
+}
+
+.panglima-game-center .arcade-game-cover img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+.panglima-game-center .arcade-game-card:hover .arcade-game-cover img {
+    transform: scale(1.06);
+}
+
+.panglima-game-center .arcade-game-cover::after {
+    content: "";
+    position: absolute;
+    inset: 40% 0 0;
+    background: linear-gradient(transparent, rgba(5, 16, 30, .65));
+    pointer-events: none;
+}
+
+.panglima-game-center .arcade-game-cover-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--arcade-cyan);
+    background:
+        radial-gradient(circle at center, rgba(40, 120, 208, .35), transparent 55%),
+        repeating-linear-gradient(
+            135deg,
+            rgba(255,255,255,.025) 0,
+            rgba(255,255,255,.025) 1px,
+            transparent 1px,
+            transparent 12px
+        );
+}
+
+.panglima-game-center .arcade-game-cover-placeholder i {
+    font-size: 55px;
+    filter: drop-shadow(0 0 12px rgba(101, 199, 255, .55));
+}
+
+.panglima-game-center .arcade-game-cover-placeholder span {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+/* BADGE */
+
+.panglima-game-center .arcade-game-badge {
+    position: absolute;
+    z-index: 2;
+    top: 12px;
+    left: 12px;
+    padding: 6px 10px;
+    color: #102b4e;
+    background: var(--arcade-gold);
+    border-radius: 6px;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: .8px;
+}
+
+/* PLAY ICON */
+
+.panglima-game-center .arcade-game-play-icon {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    color: #fff;
+    background: rgba(40, 120, 208, .85);
+    border: 2px solid rgba(255,255,255,.8);
+    border-radius: 50%;
+    opacity: 0;
+    transform: translate(-50%, -40%);
+    transition: .25s ease;
+}
+
+.panglima-game-center .arcade-game-card:hover .arcade-game-play-icon {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+.panglima-game-center .arcade-game-play-icon i {
+    font-size: 25px;
+}
+
+/* GAME INFORMATION */
+
+.panglima-game-center .arcade-game-info {
+    padding: 16px;
+}
+
+.panglima-game-center .arcade-game-category {
+    margin-bottom: 8px;
+    color: var(--arcade-cyan);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.panglima-game-center .arcade-game-info h3 {
+    margin: 0 0 7px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 850;
+    line-height: 1.35;
+}
+
+.panglima-game-center .arcade-game-description {
+    min-height: 38px;
+    margin: 0 0 15px;
+    color: #a9bed5;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* CARD BOTTOM */
+
+.panglima-game-center .arcade-game-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255,255,255,.1);
+}
+
+.panglima-game-center .arcade-xp-track {
+    color: var(--arcade-gold);
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.panglima-game-center .arcade-play-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 9px 13px;
+    color: #fff;
+    background: linear-gradient(135deg, #2878d0, #14539b);
+    border: 1px solid rgba(101, 199, 255, .35);
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: .5px;
+    transition: .2s ease;
+}
+
+.panglima-game-center .arcade-play-button:hover {
+    color: #102b4e;
+    background: var(--arcade-cyan);
+    box-shadow: 0 0 16px rgba(101, 199, 255, .35);
+}
+
+/* EMPTY STATE */
+
+.panglima-game-center .game-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 230px;
+    padding: 30px 20px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 50% 0%, rgba(40, 120, 208, .2), transparent 65%),
+        linear-gradient(145deg, #142f4e, #0b1b30);
+    border: 1px dashed rgba(101, 199, 255, .35);
+    border-radius: 15px;
+}
+
+.panglima-game-center .game-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 14px;
+    color: var(--arcade-cyan);
+    background: rgba(40, 120, 208, .15);
+    border: 1px solid rgba(101, 199, 255, .3);
+    border-radius: 18px;
+}
+
+.panglima-game-center .game-empty-icon i {
+    font-size: 32px;
+}
+
+.panglima-game-center .game-empty-state h3 {
+    margin-bottom: 7px;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.panglima-game-center .game-empty-state p {
+    max-width: 420px;
+    margin-bottom: 12px;
+    color: #a9bed5;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.panglima-game-center .game-empty-state > span {
+    color: var(--arcade-gold);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* PAGINATION */
+
+.panglima-game-center .game-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .panglima-game-center .game-arcade-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .panglima-game-center .arcade-game-cover {
+        height: 170px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+    .panglima-game-center {
+        padding: 16px 12px;
+    }
+
+    .panglima-game-center .game-library-heading {
+        gap: 10px;
+        padding-bottom: 15px;
+        margin-bottom: 18px;
+    }
+
+    .panglima-game-center .game-library-heading h1 {
+        font-size: 24px;
+    }
+
+    .panglima-game-center .game-library-heading p {
+        max-width: 220px;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .panglima-game-center .game-count {
+        min-width: 70px;
+        padding: 8px 9px;
+    }
+
+    .panglima-game-center .game-count strong {
+        font-size: 21px;
+    }
+
+    .panglima-game-center .game-count span {
+        font-size: 7px;
+        text-align: center;
+    }
+
+    .panglima-game-center .game-library-section h2 {
+        font-size: 14px;
+    }
+
+    .panglima-game-center .game-arcade-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .panglima-game-center .arcade-game-cover {
+        height: 125px;
+    }
+
+    .panglima-game-center .arcade-game-cover-placeholder i {
+        font-size: 38px;
+    }
+
+    .panglima-game-center .arcade-game-cover-placeholder span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .panglima-game-center .arcade-game-badge {
+        top: 7px;
+        left: 7px;
+        padding: 4px 6px;
+        font-size: 7px;
+    }
+
+    .panglima-game-center .arcade-game-info {
+        padding: 10px;
+    }
+
+    .panglima-game-center .arcade-game-category {
+        font-size: 8px;
+        margin-bottom: 6px;
+    }
+
+    .panglima-game-center .arcade-game-info h3 {
+        font-size: 13px;
+    }
+
+    .panglima-game-center .arcade-game-description {
+        min-height: 48px;
+        margin-bottom: 10px;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .panglima-game-center .arcade-game-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+        padding-top: 9px;
+    }
+
+    .panglima-game-center .arcade-xp-track {
+        font-size: 9px;
+    }
+
+    .panglima-game-center .arcade-game-bottom form {
+        width: 100%;
+    }
+
+    .panglima-game-center .arcade-play-button {
+        width: 100%;
+        padding: 8px 6px;
+        font-size: 9px;
+    }
+
+    .panglima-game-center .game-empty-state {
+        min-height: 200px;
+        padding: 22px 15px;
+    }
+
+    .panglima-game-center .game-empty-state h3 {
+        font-size: 16px;
+    }
+}

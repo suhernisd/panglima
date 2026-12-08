@@ -1,0 +1,278 @@
+kode_kecamatan;nama_kecamatan;kode_wilayah;nama_wilayah;jenis
+321101;Wado;3211012001;Cimungkal;desa
+321101;Wado;3211012002;Ganjaresik;desa
+321101;Wado;3211012003;Cilengkrang;desa
+321101;Wado;3211012004;Cikareo Selatan;desa
+321101;Wado;3211012005;Cikareo Utara;desa
+321101;Wado;3211012006;Wado;desa
+321101;Wado;3211012007;Mulyajaya;desa
+321101;Wado;3211012009;Sukajadi;desa
+321101;Wado;3211012010;Cisurat;desa
+321101;Wado;3211012011;Sukapura;desa
+321102;Jatinunggal;3211022001;Sirnasari;desa
+321102;Jatinunggal;3211022002;Tarikolot;desa
+321102;Jatinunggal;3211022003;Pawenang;desa
+321102;Jatinunggal;3211022004;Sarimekar;desa
+321102;Jatinunggal;3211022005;Banjarsari;desa
+321102;Jatinunggal;3211022006;Kirisik;desa
+321102;Jatinunggal;3211022007;Sukamanah;desa
+321102;Jatinunggal;3211022008;Cipeundeuy;desa
+321102;Jatinunggal;3211022009;Cimanintin;desa
+321103;Darmaraja;3211032001;Darmaraja;desa
+321103;Darmaraja;3211032002;Darmajaya;desa
+321103;Darmaraja;3211032003;Sukamenak;desa
+321103;Darmaraja;3211032005;Sukaratu;desa
+321103;Darmaraja;3211032006;Cikeusi;desa
+321103;Darmaraja;3211032007;Cipeuteuy;desa
+321103;Darmaraja;3211032009;Cieunteung;desa
+321103;Darmaraja;3211032010;Karangpakuan;desa
+321103;Darmaraja;3211032011;Pakualam;desa
+321103;Darmaraja;3211032013;Neglasari;desa
+321103;Darmaraja;3211032015;Tarunajaya;desa
+321103;Darmaraja;3211032016;Ranggon;desa
+321104;Cibugel;3211042001;Jayamekar;desa
+321104;Cibugel;3211042002;Buanamekar;desa
+321104;Cibugel;3211042003;Cibugel;desa
+321104;Cibugel;3211042004;Sukaraja;desa
+321104;Cibugel;3211042005;Cipasang;desa
+321104;Cibugel;3211042006;Tamansari;desa
+321104;Cibugel;3211042007;Jayamandiri;desa
+321105;Cisitu;3211052001;Cisitu;desa
+321105;Cisitu;3211052002;Situmekar;desa
+321105;Cisitu;3211052003;Pajagan;desa
+321105;Cisitu;3211052004;Cigintung;desa
+321105;Cisitu;3211052005;Sundamekar;desa
+321105;Cisitu;3211052006;Linggajaya;desa
+321105;Cisitu;3211052007;Ranjeng;desa
+321105;Cisitu;3211052008;Cilopang;desa
+321105;Cisitu;3211052009;Cimarga;desa
+321105;Cisitu;3211052010;Cinangsi;desa
+321106;Situraja;3211062001;Situraja Utara;desa
+321106;Situraja;3211062002;Situraja;desa
+321106;Situraja;3211062003;Mekarmulya;desa
+321106;Situraja;3211062004;Cikadu;desa
+321106;Situraja;3211062005;Bangbayang;desa
+321106;Situraja;3211062006;Kaduwulung;desa
+321106;Situraja;3211062007;Karangheuleut;desa
+321106;Situraja;3211062008;Cijeler;desa
+321106;Situraja;3211062009;Ambit;desa
+321106;Situraja;3211062010;Jatimekar;desa
+321106;Situraja;3211062011;Cijati;desa
+321106;Situraja;3211062012;Pamulihan;desa
+321106;Situraja;3211062013;Malaka;desa
+321106;Situraja;3211062014;Sukatali;desa
+321106;Situraja;3211062015;Cicarimanah;desa
+321107;Conggeang;3211072001;Conggeang Kulon;desa
+321107;Conggeang;3211072002;Conggeang Wetan;desa
+321107;Conggeang;3211072003;Cipamekar;desa
+321107;Conggeang;3211072004;Cibeureuyeuh;desa
+321107;Conggeang;3211072005;Jambu;desa
+321107;Conggeang;3211072006;Babakan Asem;desa
+321107;Conggeang;3211072007;Padaasih;desa
+321107;Conggeang;3211072008;Ungkal;desa
+321107;Conggeang;3211072009;Karang Layung;desa
+321107;Conggeang;3211072010;Cacaban;desa
+321107;Conggeang;3211072011;Narimbang;desa
+321107;Conggeang;3211072012;Cibubuan;desa
+321108;Paseh;3211082001;Pasehkidul;desa
+321108;Paseh;3211082002;Paseh Kaler;desa
+321108;Paseh;3211082003;Legok Kidul;desa
+321108;Paseh;3211082004;Legok Kaler;desa
+321108;Paseh;3211082005;Bongkok;desa
+321108;Paseh;3211082006;Padanan;desa
+321108;Paseh;3211082007;Pasirreungit;desa
+321108;Paseh;3211082008;Cijambe;desa
+321108;Paseh;3211082009;Haurkuning;desa
+321108;Paseh;3211082010;Citepok;desa
+321109;Surian;3211092001;Wanasari;desa
+321109;Surian;3211092002;Wanajaya;desa
+321109;Surian;3211092003;Pamekarsari;desa
+321109;Surian;3211092004;Tanjung;desa
+321109;Surian;3211092005;Surian;desa
+321109;Surian;3211092006;Suriamukti;desa
+321109;Surian;3211092007;Suriamedal;desa
+321109;Surian;3211092008;Ranggasari;desa
+321109;Surian;3211092009;Nanjung Wangi;desa
+321110;Buahdua;3211102001;Buahdua;desa
+321110;Buahdua;3211102002;Hariang;desa
+321110;Buahdua;3211102003;Karangbungur;desa
+321110;Buahdua;3211102004;Mekarmukti;desa
+321110;Buahdua;3211102005;Citaleus;desa
+321110;Buahdua;3211102006;Nagrak;desa
+321110;Buahdua;3211102007;Cibitung;desa
+321110;Buahdua;3211102008;Sekarwangi;desa
+321110;Buahdua;3211102009;Gendereh;desa
+321110;Buahdua;3211102010;Panyindangan;desa
+321110;Buahdua;3211102011;Cilangkap;desa
+321110;Buahdua;3211102012;Bojongloa;desa
+321110;Buahdua;3211102013;Cikurubuk;desa
+321110;Buahdua;3211102014;Ciawitali;desa
+321111;Tanjungsari;3211112001;Gudang;desa
+321111;Tanjungsari;3211112002;Tanjungsari;desa
+321111;Tanjungsari;3211112003;Jatisari;desa
+321111;Tanjungsari;3211112004;Margaluyu;desa
+321111;Tanjungsari;3211112005;Kutamandiri;desa
+321111;Tanjungsari;3211112006;Margajaya;desa
+321111;Tanjungsari;3211112007;Raharja;desa
+321111;Tanjungsari;3211112008;Cijambu;desa
+321111;Tanjungsari;3211112009;Pasigaran;desa
+321111;Tanjungsari;3211112010;Gunungmanik;desa
+321111;Tanjungsari;3211112011;Kadakajaya;desa
+321111;Tanjungsari;3211112012;Cinanjung;desa
+321112;Sukasari;3211122001;Sukasari;desa
+321112;Sukasari;3211122002;Genteng;desa
+321112;Sukasari;3211122003;Banyuresmi;desa
+321112;Sukasari;3211122004;Nanggerang;desa
+321112;Sukasari;3211122005;Mekarsari;desa
+321112;Sukasari;3211122006;Sindangsari;desa
+321112;Sukasari;3211122007;Sukarapih;desa
+321113;Pamulihan;3211132001;Cigendel;desa
+321113;Pamulihan;3211132002;Cijeruk;desa
+321113;Pamulihan;3211132003;Pamulihan;desa
+321113;Pamulihan;3211132004;Haurgombong;desa
+321113;Pamulihan;3211132005;Cilembu;desa
+321113;Pamulihan;3211132006;Cimarias;desa
+321113;Pamulihan;3211132007;Cinanggerang;desa
+321113;Pamulihan;3211132008;Mekarbakti;desa
+321113;Pamulihan;3211132009;Sukawangi;desa
+321113;Pamulihan;3211132010;Ciptasari;desa
+321113;Pamulihan;3211132011;Citali;desa
+321114;Cimanggung;3211142001;Cimanggung;desa
+321114;Cimanggung;3211142002;Sindangpakuon;desa
+321114;Cimanggung;3211142003;Tegalmanggung;desa
+321114;Cimanggung;3211142004;Sindulang;desa
+321114;Cimanggung;3211142005;Sindanggalih;desa
+321114;Cimanggung;3211142006;Sawahdadap;desa
+321114;Cimanggung;3211142007;Cikahuripan;desa
+321114;Cimanggung;3211142008;Sukadana;desa
+321114;Cimanggung;3211142009;Mangunarga;desa
+321114;Cimanggung;3211142010;Cihanjuang;desa
+321114;Cimanggung;3211142011;Pasirnanjung;desa
+321115;Jatinangor;3211152001;Cikeruh;desa
+321115;Jatinangor;3211152002;Hegarmanah;desa
+321115;Jatinangor;3211152003;Cibeusi;desa
+321115;Jatinangor;3211152004;Cipacing;desa
+321115;Jatinangor;3211152005;Sayang;desa
+321115;Jatinangor;3211152006;Mekargalih;desa
+321115;Jatinangor;3211152007;Cintamulya;desa
+321115;Jatinangor;3211152008;Jatimukti;desa
+321115;Jatinangor;3211152009;Cisempur;desa
+321115;Jatinangor;3211152010;Jatiroke;desa
+321115;Jatinangor;3211152011;Cileles;desa
+321115;Jatinangor;3211152012;Cilayung;desa
+321116;Rancakalong;3211162001;Nagarawangi;desa
+321116;Rancakalong;3211162002;Cibunar;desa
+321116;Rancakalong;3211162003;Pangadegan;desa
+321116;Rancakalong;3211162004;Sukahayu;desa
+321116;Rancakalong;3211162005;Sukamaju;desa
+321116;Rancakalong;3211162006;Pamekaran;desa
+321116;Rancakalong;3211162007;Rancakalong;desa
+321116;Rancakalong;3211162008;Sukasirnarasa;desa
+321116;Rancakalong;3211162009;Cibungur;desa
+321116;Rancakalong;3211162010;Pasirbiru;desa
+321117;Sumedang Selatan;3211171001;Pasanggrahan Baru;kelurahan
+321117;Sumedang Selatan;3211171002;Kotakulon;kelurahan
+321117;Sumedang Selatan;3211171003;Regolwetan;kelurahan
+321117;Sumedang Selatan;3211171004;Cipameungpeuk;kelurahan
+321117;Sumedang Selatan;3211172005;Sukagalih;desa
+321117;Sumedang Selatan;3211172006;Baginda;desa
+321117;Sumedang Selatan;3211172007;Cipancar;desa
+321117;Sumedang Selatan;3211172008;Citengah;desa
+321117;Sumedang Selatan;3211172009;Gunasari;desa
+321117;Sumedang Selatan;3211172010;Sukajaya;desa
+321117;Sumedang Selatan;3211172011;Margamekar;desa
+321117;Sumedang Selatan;3211172012;Ciherang;desa
+321117;Sumedang Selatan;3211172013;Margalaksana;desa
+321117;Sumedang Selatan;3211172014;Mekar Rahayu;desa
+321118;Sumedang Utara;3211181001;Kotakaler;kelurahan
+321118;Sumedang Utara;3211181002;Situ;kelurahan
+321118;Sumedang Utara;3211181003;Talun;kelurahan
+321118;Sumedang Utara;3211182004;Padasuka;desa
+321118;Sumedang Utara;3211182005;Mulyasari;desa
+321118;Sumedang Utara;3211182006;Girimukti;desa
+321118;Sumedang Utara;3211182007;Mekarjaya;desa
+321118;Sumedang Utara;3211182008;Margamukti;desa
+321118;Sumedang Utara;3211182009;Sirnamulya;desa
+321118;Sumedang Utara;3211182010;Kebonjati;desa
+321118;Sumedang Utara;3211182011;Jatihurip;desa
+321118;Sumedang Utara;3211182012;Jatimulya;desa
+321118;Sumedang Utara;3211182013;Rancamulya;desa
+321119;Ganeas;3211192001;Ganeas;desa
+321119;Ganeas;3211192002;Dayeuhluhur;desa
+321119;Ganeas;3211192003;Cikoneng;desa
+321119;Ganeas;3211192004;Sukaluyu;desa
+321119;Ganeas;3211192005;Sukawening;desa
+321119;Ganeas;3211192006;Tanjunghurip;desa
+321119;Ganeas;3211192007;Cikondang;desa
+321119;Ganeas;3211192008;Cikonengkulon;desa
+321120;Tanjungkerta;3211202001;Sukamantri;desa
+321120;Tanjungkerta;3211202002;Cipanas;desa
+321120;Tanjungkerta;3211202003;Gunturmekar;desa
+321120;Tanjungkerta;3211202004;Mulyamekar;desa
+321120;Tanjungkerta;3211202005;Banyuasih;desa
+321120;Tanjungkerta;3211202006;Kertamekar;desa
+321120;Tanjungkerta;3211202007;Kertaharja;desa
+321120;Tanjungkerta;3211202008;Cigentur;desa
+321120;Tanjungkerta;3211202009;Tanjungmekar;desa
+321120;Tanjungkerta;3211202010;Tanjungmulya;desa
+321120;Tanjungkerta;3211202011;Baros;desa
+321120;Tanjungkerta;3211202012;Awilega;desa
+321121;Tanjungmedar;3211212001;Cikaramas;desa
+321121;Tanjungmedar;3211212002;Wargaluyu;desa
+321121;Tanjungmedar;3211212003;Jingkang;desa
+321121;Tanjungmedar;3211212004;Kamal;desa
+321121;Tanjungmedar;3211212005;Kertamukti;desa
+321121;Tanjungmedar;3211212006;Tanjungwangi;desa
+321121;Tanjungmedar;3211212007;Sukamukti;desa
+321121;Tanjungmedar;3211212008;Sukatani;desa
+321121;Tanjungmedar;3211212009;Tanjung Medar;desa
+321122;Cimalaka;3211222001;Cimalaka;desa
+321122;Cimalaka;3211222002;Galudra;desa
+321122;Cimalaka;3211222003;Cibeureum Kulon;desa
+321122;Cimalaka;3211222004;Naluk;desa
+321122;Cimalaka;3211222005;Nyalindung;desa
+321122;Cimalaka;3211222006;Trunamanggala;desa
+321122;Cimalaka;3211222007;Cikole;desa
+321122;Cimalaka;3211222008;Cibeureum Wetan;desa
+321122;Cimalaka;3211222009;Mandalaherang;desa
+321122;Cimalaka;3211222010;Licin;desa
+321122;Cimalaka;3211222011;Citimun;desa
+321122;Cimalaka;3211222012;Serang;desa
+321122;Cimalaka;3211222013;Padasari;desa
+321122;Cimalaka;3211222014;Cimuja;desa
+321123;Cisarua;3211232001;Cisarua;desa
+321123;Cisarua;3211232002;Ciuyah;desa
+321123;Cisarua;3211232003;Cimara;desa
+321123;Cisarua;3211232004;Bantarmara;desa
+321123;Cisarua;3211232005;Cipandanwangi;desa
+321123;Cisarua;3211232006;Cisalak;desa
+321123;Cisarua;3211232007;Kebonkalapa;desa
+321124;Tomo;3211242001;Tomo;desa
+321124;Tomo;3211242002;Tolengas;desa
+321124;Tomo;3211242003;Darmawangi;desa
+321124;Tomo;3211242004;Marongge;desa
+321124;Tomo;3211242005;Jembarwangi;desa
+321124;Tomo;3211242006;Bugel;desa
+321124;Tomo;3211242007;Cipeles;desa
+321124;Tomo;3211242008;Karyamukti;desa
+321124;Tomo;3211242010;Mekarwangi;desa
+321125;Ujungjaya;3211252001;Ujungjaya;desa
+321125;Ujungjaya;3211252002;Palabuan;desa
+321125;Ujungjaya;3211252003;Palasari;desa
+321125;Ujungjaya;3211252004;Keboncau;desa
+321125;Ujungjaya;3211252005;Sakurjaya;desa
+321125;Ujungjaya;3211252006;Kudangwangi;desa
+321125;Ujungjaya;3211252007;Sukamulya;desa
+321125;Ujungjaya;3211252008;Cipelang;desa
+321125;Ujungjaya;3211252009;Cibuluh;desa
+321126;Jatigede;3211262001;Cijeungjing;desa
+321126;Jatigede;3211262002;Kadujaya;desa
+321126;Jatigede;3211262003;Lebaksiuh;desa
+321126;Jatigede;3211262004;Cintajaya;desa
+321126;Jatigede;3211262005;Cipicung;desa
+321126;Jatigede;3211262006;Mekarasih;desa
+321126;Jatigede;3211262008;Ciranggem;desa
+321126;Jatigede;3211262009;Cisampih;desa
+321126;Jatigede;3211262010;Jemah;desa
+321126;Jatigede;3211262011;Karedok;desa
+321126;Jatigede;3211262012;Kadu;desa

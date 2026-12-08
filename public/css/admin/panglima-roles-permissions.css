@@ -1,0 +1,247 @@
+
+/* =========================================
+   PANGLIMA - ROLE & PERMISSION MANAGEMENT
+========================================= */
+
+.role-management {
+    color: #26384d;
+}
+
+.role-management .role-card,
+.role-management .role-form-card,
+.role-management .permission-card {
+    height: 100%;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 16px;
+    transition: .2s ease;
+}
+
+.role-management .role-card {
+    padding: 24px;
+}
+
+.role-management .role-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(16, 43, 78, .09);
+}
+
+.role-management .role-icon,
+.role-management .role-form-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: #edf2f8;
+    color: #102b4e;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+.role-management .role-icon.super {
+    background: #fff5dc;
+    color: #a87512;
+}
+
+.role-management .role-count {
+    background: #f5f7fa;
+    border-radius: 12px;
+    padding: 12px 14px;
+}
+
+.role-management .role-actions .btn {
+    border-radius: 9px;
+}
+
+.role-management .role-form-card {
+    padding: 24px;
+}
+
+.role-management .form-label {
+    font-weight: 600;
+    color: #26384d;
+}
+
+.role-management .form-control,
+.role-management .form-select {
+    border-radius: 10px;
+    padding: 11px 13px;
+}
+
+.role-management .form-control:focus,
+.role-management .form-select:focus {
+    border-color: #102b4e;
+    box-shadow: 0 0 0 .2rem rgba(16, 43, 78, .08);
+}
+
+.role-management .role-code {
+    background: #f5f7fa;
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: #526174;
+    font-family: monospace;
+}
+
+.role-management .permission-card {
+    padding: 20px;
+}
+
+.role-management .permission-module {
+    border: 1px solid #e8edf3;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+.role-management .permission-module-header {
+    background: #f5f7fa;
+    padding: 15px 18px;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.role-management .permission-item {
+    padding: 13px 18px;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.role-management .permission-item:last-child {
+    border-bottom: 0;
+}
+
+.role-management .permission-item:hover {
+    background: #fafbfd;
+}
+
+.role-management .form-check-input:checked {
+    background-color: #102b4e;
+    border-color: #102b4e;
+}
+
+.role-management .btn-primary {
+    background: #102b4e;
+    border-color: #102b4e;
+}
+
+.role-management .btn-primary:hover {
+    background: #183e6b;
+    border-color: #183e6b;
+}
+
+.role-management .btn {
+    border-radius: 9px;
+}
+
+/* =========================================
+   PAGINATION - PANGLIMA
+========================================= */
+
+.role-management .panglima-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 8px;
+    padding: 18px 4px 2px;
+    border-top: 1px solid #edf0f4;
+}
+
+.role-management .panglima-pagination-info {
+    color: #8491a2;
+    font-size: 13px;
+}
+
+.role-management .panglima-pagination-info strong {
+    color: #26384d;
+    font-weight: 700;
+}
+
+.role-management .panglima-pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.role-management .panglima-page-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 0 13px;
+    border: 1px solid #e3e9f0;
+    border-radius: 9px;
+    background: #fff;
+    color: #344b65;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease,
+                border-color .2s ease, box-shadow .2s ease;
+}
+
+.role-management .panglima-page-button:not(.disabled):hover {
+    background: #102b4e;
+    border-color: #102b4e;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(16, 43, 78, .12);
+}
+
+.role-management .panglima-page-button i {
+    font-size: 12px;
+    line-height: 1;
+}
+
+.role-management .panglima-page-button.disabled {
+    background: #f7f9fb;
+    color: #b5bfca;
+    border-color: #edf0f4;
+    cursor: not-allowed;
+}
+
+.role-management .panglima-page-current {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 36px;
+    padding: 0 12px;
+    border-radius: 9px;
+    background: #edf3fa;
+    color: #102b4e;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.role-management .panglima-page-current span {
+    color: #9aa8b8;
+    font-weight: 400;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 767.98px) {
+    .role-management .role-card,
+    .role-management .role-form-card,
+    .role-management .permission-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .role-management .panglima-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .role-management .panglima-pagination-controls {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .role-management .panglima-page-button {
+        padding: 0 10px;
+    }
+}

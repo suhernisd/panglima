@@ -1,0 +1,110 @@
+
+/* =====================================================
+   PANGLIMA - GLOBAL TYPOGRAPHY SYSTEM
+   Berlaku untuk seluruh halaman portal
+===================================================== */
+
+:root {
+    --pg-font-family: 'Inter', sans-serif;
+
+    --pg-text-xs: 11px;
+    --pg-text-sm: 12px;
+    --pg-text-base: 14px;
+    --pg-text-md: 15px;
+    --pg-text-lg: 17px;
+    --pg-heading-sm: 18px;
+    --pg-heading-md: 22px;
+    --pg-heading-lg: 26px;
+}
+
+/* FONT UTAMA SELURUH PORTAL */
+body {
+    font-family: var(--pg-font-family);
+    font-size: var(--pg-text-base);
+    line-height: 1.55;
+    color: var(--panglima-text);
+}
+
+/* PARAGRAF DAN TEKS UMUM */
+p,
+li,
+label {
+    font-size: inherit;
+}
+
+/* HIERARKI JUDUL */
+h1 {
+    font-size: var(--pg-heading-lg);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: var(--pg-heading-md);
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+h3 {
+    font-size: var(--pg-heading-sm);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+h4,
+h5 {
+    font-size: var(--pg-text-md);
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+h6 {
+    font-size: var(--pg-text-base);
+    font-weight: 600;
+}
+
+/* TABEL */
+.table {
+    font-size: var(--pg-text-sm);
+}
+
+/* FORMULIR */
+.form-control,
+.form-select,
+.form-check-label,
+textarea {
+    font-family: inherit;
+    font-size: var(--pg-text-base);
+}
+
+/* TOMBOL */
+.btn {
+    font-family: inherit;
+    font-size: 13px;
+}
+
+/* KETERANGAN KECIL */
+small,
+.small {
+    font-size: var(--pg-text-sm);
+}
+
+/* BADGE */
+.badge {
+    font-size: var(--pg-text-xs);
+}
+
+/* SIDEBAR: PERTAHANKAN UKURAN YANG SUDAH ADA */
+/* Header dan navigasi juga tidak diubah */
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    :root {
+        --pg-text-base: 13px;
+        --pg-heading-lg: 22px;
+        --pg-heading-md: 19px;
+        --pg-heading-sm: 17px;
+    }
+}
+
+

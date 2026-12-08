@@ -1,0 +1,263 @@
+
+/* PANGLIMA CONTENT INTERACTIONS */
+
+.pi-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border: 1px solid #e5eaf0;
+    border-radius: 8px;
+    background: #fff;
+    color: #526174;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.pi-action-btn:hover {
+    background: #f5f7fa;
+    border-color: #cbd5e1;
+}
+
+.pi-action-btn.is-active {
+    color: #102b4e;
+    border-color: #f4c66a;
+    background: #fff9e9;
+}
+
+.pi-action-btn:disabled,
+.pi-submit-btn:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.pi-count {
+    font-size: 12px;
+    color: #7b8796;
+}
+
+.pi-comment-section {
+    margin-top: 24px;
+}
+
+.pi-comment-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.pi-comment-heading h5 {
+    margin: 0;
+    color: #102b4e;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.pi-comment-total {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 7px;
+    border-radius: 20px;
+    background: #edf2f7;
+    color: #526174;
+    font-size: 12px;
+}
+
+.pi-comment-form {
+    margin-bottom: 20px;
+}
+
+.pi-comment-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dfe5ec;
+    border-radius: 10px;
+    resize: vertical;
+    outline: none;
+    font: inherit;
+    font-size: 13px;
+}
+
+.pi-comment-form textarea:focus {
+    border-color: #102b4e;
+    box-shadow: 0 0 0 3px rgba(16, 43, 78, .08);
+}
+
+.pi-comment-form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.pi-comment-form-footer small {
+    color: #8994a3;
+    font-size: 11px;
+}
+
+.pi-submit-btn {
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 7px;
+    background: #102b4e;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.pi-submit-btn:hover {
+    background: #1b416b;
+}
+
+.pi-comment {
+    display: flex;
+    gap: 11px;
+    padding: 14px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.pi-comment-avatar {
+    display: flex;
+    flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #eaf0f7;
+    color: #102b4e;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.pi-comment-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.pi-comment-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.pi-comment-meta strong {
+    color: #26364a;
+    font-size: 13px;
+}
+
+.pi-comment-meta small {
+    color: #8994a3;
+    font-size: 11px;
+}
+
+.pi-comment-body {
+    margin: 5px 0;
+    color: #465568;
+    font-size: 13px;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.pi-comment-tools {
+    display: flex;
+    gap: 12px;
+}
+
+.pi-text-btn {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #64748b;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.pi-text-btn:hover {
+    color: #102b4e;
+    text-decoration: underline;
+}
+
+.pi-delete-btn:hover {
+    color: #dc3545;
+}
+
+.pi-reply-form {
+    margin-top: 12px;
+}
+
+.pi-replies {
+    margin-top: 8px;
+    padding-left: 12px;
+    border-left: 2px solid #edf0f4;
+}
+
+.pi-reply {
+    padding: 10px 0;
+    border-bottom: 0;
+}
+
+.pi-empty-comments {
+    padding: 22px 12px;
+    color: #8994a3;
+    text-align: center;
+    font-size: 13px;
+}
+
+.pi-error {
+    margin-top: 6px;
+    color: #dc3545;
+    font-size: 12px;
+}
+
+@media (max-width: 576px) {
+    .pi-action-btn {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+    .pi-comment {
+        gap: 8px;
+    }
+
+    .pi-replies {
+        padding-left: 8px;
+    }
+}
+
+
+.pi-feedback {
+    margin-top: 5px;
+    color: #198754;
+    font-size: 12px;
+}
+
+.pi-feedback.is-error {
+    color: #dc3545;
+}
+
+.pi-comment-heading {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pi-comment-icon {
+    font-size: 15px;
+    color: #6c757d;
+}
+
+.pi-comment-total {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6c757d;
+    line-height: 1;
+}

@@ -1,0 +1,600 @@
+
+/* =========================================
+   PANGLIMA QUIZ LIST
+   ========================================= */
+
+.quiz-arena-page {
+    min-height: 100vh;
+    padding-bottom: 24px;
+    background: #f4f6fc;
+}
+
+/* HERO */
+
+.quiz-arena-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 24px 30px;
+    border-radius: 17px;
+    color: #fff;
+    background: linear-gradient(120deg, #172b59, #344fa1, #6744b9);
+}
+
+.quiz-arena-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+    padding: 6px 11px;
+    border-radius: 30px;
+    background: rgba(255,255,255,.15);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.quiz-arena-hero h1 {
+    max-width: 600px;
+    margin: 0 0 8px;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.quiz-arena-hero p {
+    max-width: 560px;
+    margin: 0;
+    color: #e2e8ff;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.quiz-hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 14px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.quiz-hero-stats span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.quiz-hero-trophy {
+    font-size: 76px;
+    line-height: 1;
+    filter: drop-shadow(0 8px 9px rgba(0,0,0,.2));
+}
+
+.quiz-hero-stars {
+    margin-top: 7px;
+    font-size: 16px;
+}
+
+/* JUDUL DAFTAR */
+
+.quiz-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.quiz-section-title {
+    margin: 0 0 3px;
+    color: #192b50;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.quiz-list-heading p {
+    margin: 0;
+    color: #778197;
+    font-size: 11px;
+}
+
+.quiz-total {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    padding: 7px 12px;
+    border-radius: 30px;
+    background: #fff;
+    color: #344fa1;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+/* KARTU KUIS */
+
+.quiz-card {
+    height: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 13px rgba(30,45,80,.06);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.quiz-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(30,45,80,.11);
+}
+
+.quiz-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 14px 0;
+}
+
+.quiz-card-category {
+    overflow: hidden;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .4px;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.quiz-card-icon {
+    width: 29px;
+    height: 29px;
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+/* COVER: UKURAN TERBATAS, TIDAK MEMENUHI KARTU */
+
+.quiz-card-illustration,
+.quiz-card-cover {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 36px);
+    height: 125px;
+    overflow: hidden;
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+.quiz-card-illustration {
+    font-size: 48px;
+}
+
+.quiz-card-decoration {
+    position: absolute;
+    top: 8px;
+    right: 13px;
+    font-size: 19px;
+}
+
+.quiz-card-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* ISI KARTU */
+
+.quiz-card-body {
+    padding: 12px 14px 14px;
+}
+
+.quiz-card-level {
+    margin-bottom: 5px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.quiz-card-body h3 {
+    margin: 0 0 5px;
+    color: #1c2c4e;
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 1.35;
+}
+
+.quiz-card-description {
+    min-height: 32px;
+    margin: 0;
+    color: #778197;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+/* INFORMASI KUIS */
+
+.quiz-card-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 10px;
+    margin: 11px 0;
+    padding: 10px 0;
+    border-top: 1px solid #edf0f5;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.quiz-card-info div {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    min-width: 0;
+    color: #53617a;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.quiz-card-info i {
+    flex-shrink: 0;
+    font-size: 11px;
+}
+
+/* TOMBOL */
+
+.quiz-card-actions {
+    display: flex;
+    align-items: stretch;
+    gap: 7px;
+}
+
+.quiz-start-form {
+    min-width: 0;
+    flex: 1;
+}
+
+.quiz-start-button,
+.quiz-ranking-button {
+    min-height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: .2px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: filter .2s ease;
+}
+
+.quiz-start-button {
+    width: 100%;
+    justify-content: space-between;
+    color: #fff;
+}
+
+.quiz-start-button:hover {
+    color: #fff;
+    filter: brightness(1.1);
+}
+
+.quiz-ranking-button:hover {
+    filter: brightness(.94);
+}
+
+/* WARNA KARTU */
+
+.quiz-card-purple .quiz-card-illustration,
+.quiz-card-purple .quiz-card-icon {
+    background: #eee6ff;
+    color: #7145c5;
+}
+
+.quiz-card-purple .quiz-card-category,
+.quiz-card-purple .quiz-card-level {
+    color: #7145c5;
+}
+
+.quiz-card-purple .quiz-start-button {
+    background: #7145c5;
+}
+
+.quiz-card-purple .quiz-ranking-button {
+    background: #eee6ff;
+    color: #7145c5;
+}
+
+.quiz-card-blue .quiz-card-illustration,
+.quiz-card-blue .quiz-card-icon {
+    background: #e1f0ff;
+    color: #2379cf;
+}
+
+.quiz-card-blue .quiz-card-category,
+.quiz-card-blue .quiz-card-level {
+    color: #2379cf;
+}
+
+.quiz-card-blue .quiz-start-button {
+    background: #2379cf;
+}
+
+.quiz-card-blue .quiz-ranking-button {
+    background: #e1f0ff;
+    color: #2379cf;
+}
+
+.quiz-card-orange .quiz-card-illustration,
+.quiz-card-orange .quiz-card-icon {
+    background: #fff0df;
+    color: #e8872e;
+}
+
+.quiz-card-orange .quiz-card-category,
+.quiz-card-orange .quiz-card-level {
+    color: #e8872e;
+}
+
+.quiz-card-orange .quiz-start-button {
+    background: #e8872e;
+}
+
+.quiz-card-orange .quiz-ranking-button {
+    background: #fff0df;
+    color: #e8872e;
+}
+
+.quiz-card-green .quiz-card-illustration,
+.quiz-card-green .quiz-card-icon {
+    background: #e0f6eb;
+    color: #209667;
+}
+
+.quiz-card-green .quiz-card-category,
+.quiz-card-green .quiz-card-level {
+    color: #209667;
+}
+
+.quiz-card-green .quiz-start-button {
+    background: #209667;
+}
+
+.quiz-card-green .quiz-ranking-button {
+    background: #e0f6eb;
+    color: #209667;
+}
+
+.quiz-card-pink .quiz-card-illustration,
+.quiz-card-pink .quiz-card-icon {
+    background: #ffe5ef;
+    color: #d34f83;
+}
+
+.quiz-card-pink .quiz-card-category,
+.quiz-card-pink .quiz-card-level {
+    color: #d34f83;
+}
+
+.quiz-card-pink .quiz-start-button {
+    background: #d34f83;
+}
+
+.quiz-card-pink .quiz-ranking-button {
+    background: #ffe5ef;
+    color: #d34f83;
+}
+
+/* KOSONG */
+
+.quiz-empty {
+    padding: 35px 16px;
+    border-radius: 14px;
+    background: #fff;
+    text-align: center;
+}
+
+.quiz-empty div {
+    margin-bottom: 8px;
+    font-size: 40px;
+}
+
+.quiz-empty h3 {
+    margin-bottom: 5px;
+    color: #192b50;
+    font-size: 17px;
+    font-weight: 900;
+}
+
+.quiz-empty p {
+    margin: 0;
+    color: #778197;
+    font-size: 12px;
+}
+
+/* PAGINATION */
+
+.quiz-pagination {
+    font-size: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+    .quiz-arena-hero {
+        padding: 20px 22px;
+    }
+
+    .quiz-hero-trophy {
+        font-size: 62px;
+    }
+
+    .quiz-card-illustration,
+    .quiz-card-cover {
+        height: 110px;
+    }
+}
+
+
+/* =========================================
+   MOBILE - 2 GAME BERSEBELAHAN
+========================================= */
+
+@media (max-width: 767px) {
+
+    .quiz-arena-page {
+        padding-bottom: 15px;
+    }
+
+    .quiz-arena-hero {
+        padding: 18px 16px;
+        border-radius: 13px;
+    }
+
+    .quiz-arena-label {
+        margin-bottom: 8px;
+        padding: 5px 9px;
+        font-size: 9px;
+    }
+
+    .quiz-arena-hero h1 {
+        max-width: 100%;
+        font-size: 22px;
+    }
+
+    .quiz-arena-hero p {
+        font-size: 11px;
+    }
+
+    .quiz-hero-stats {
+        gap: 8px 12px;
+        margin-top: 11px;
+        font-size: 10px;
+    }
+
+    .quiz-hero-trophy,
+    .quiz-hero-stars {
+        display: none;
+    }
+
+    .quiz-list-heading {
+        margin-bottom: 10px;
+    }
+
+    .quiz-section-title {
+        font-size: 16px;
+    }
+
+    .quiz-list-heading p {
+        font-size: 10px;
+    }
+
+    .quiz-total {
+        padding: 6px 9px;
+        font-size: 10px;
+    }
+
+    /* COVER */
+    .quiz-card-illustration,
+    .quiz-card-cover {
+        width: calc(100% - 18px);
+        height: 75px;
+        margin: 8px auto 0;
+        border-radius: 8px;
+    }
+
+    .quiz-card-illustration {
+        font-size: 32px;
+    }
+
+    .quiz-card-top {
+        padding: 8px 9px 0;
+    }
+
+    .quiz-card-category {
+        font-size: 8px;
+    }
+
+    .quiz-card-icon {
+        width: 23px;
+        height: 23px;
+        font-size: 11px;
+    }
+
+    .quiz-card-body {
+        padding: 8px 9px 9px;
+    }
+
+    .quiz-card-level {
+        font-size: 8px;
+        margin-bottom: 4px;
+    }
+
+    .quiz-card-body h3 {
+        font-size: 12px;
+        line-height: 1.35;
+    }
+
+    .quiz-card-description {
+        min-height: 0;
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    .quiz-card-info {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        margin: 8px 0;
+        padding: 8px 0;
+    }
+
+    .quiz-card-info div {
+        font-size: 9px;
+        gap: 5px;
+    }
+
+    .quiz-card-actions {
+        gap: 5px;
+    }
+
+    .quiz-start-button,
+    .quiz-ranking-button {
+        min-height: 29px;
+        padding: 6px 4px;
+        font-size: 8px;
+        gap: 3px;
+    }
+}
+
+/* HP SANGAT KECIL */
+
+@media (max-width: 380px) {
+    .quiz-arena-hero h1 {
+        font-size: 20px;
+    }
+
+    .quiz-card-illustration,
+    .quiz-card-cover {
+        height: 65px;
+    }
+
+    .quiz-card-body {
+        padding: 7px !important;
+    }
+
+    .quiz-card-body h3 {
+        font-size: 11px;
+    }
+
+    .quiz-card-info div {
+        font-size: 8px;
+    }
+}
