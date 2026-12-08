@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "salam panglima": {
+      "commit": "1cf6fe1014692c40eaf17aa6bab5d0223efec358",
+      "computedHash": "89426d4cb0f65f3d57dbdddb35c1fb7ae40d19981e61f15bcb96fa7eb5f69e1c",
+      "skillPath": "skills/salam-panglima/SKILL.md",
+      "source": "suhernisd/panglima",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
